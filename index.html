@@ -115,6 +115,16 @@ body{padding-bottom:calc(var(--bottom58) + 24px + env(safe-area-inset-bottom));f
 @media(max-width:350px){.headrow{gap:5px}#fullscreenToggle{font-size:10px;padding:4px 6px}.homeTitle58{font-size:21px}.startcard .mainstart{font-size:12px}.nav button{font-size:10px!important}.stepNav58 button{font-size:10px}.quick58{grid-template-columns:1fr}.quick58 button{width:100%}}
 }
 @media print{.nav,.stepNav58,.jump58,.quick58{display:none!important}body{padding-bottom:0!important}}
+</style><style id="practice61-css">
+.practice61{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;background:#eef6fb}
+.practice61 h2,.practice61-end h3{margin:0 0 6px}.practice61 p,.practice61-end p{margin:0 0 10px}
+.practice61 img{height:auto}.practice61 button,.practice61-end button{min-height:44px}
+.practice61-end{border:1px solid #cadfe8;border-left:4px solid #155477;background:#edf6fa;border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.practice61-actions{display:flex;flex-wrap:wrap;gap:8px}
+.practice61-end[hidden],#guidedStart[hidden]{display:none!important}
+@media(max-width:420px){.practice61{grid-template-columns:minmax(0,1fr) 56px}.practice61-actions button{width:100%}}
+@media print{.practice61,.practice61-end{display:none!important}}
+
 </style></head>
 <body>
 <header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.0 試作版</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
@@ -783,4 +793,41 @@ renderAll();
 
 
 if((location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')&&/\/(?:index\.html)?$/.test(location.pathname)&&'serviceWorker' in navigator){const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='./manifest.webmanifest';document.head.append(manifest);navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+
+/* Preview patch: entry and exit for the existing practice flow only. */
+(()=>{
+  const by=id=>document.getElementById(id), guide=by('guidedStart'), tourMsg=by('tourMessage'), output=by('outputScreen');
+  const next=by('tourNext'), exit=by('demoExit'), reset=by('demoReset'), home=by('homeScreen'), setup=by('goBasicTop');
+  if(![guide,tourMsg,output,next,exit,reset,home,setup].every(Boolean))return;
+  const intro=document.createElement('section');
+  intro.className='card practice61 no-print';intro.setAttribute('aria-labelledby','practice61-title');
+  intro.innerHTML='<div><h2 id="practice61-title">見本で練習する</h2><p>勤務シフト・作業工程・動線図・配缶を、順番に試せます。練習中の入力は実際の施設データに保存されません。</p><button id="practice61-start" type="button">チュートリアルを始める</button></div><img data-art="fu" alt="ふーぴょん" width="72" height="72">';
+  const oldTutorial=guide.closest('.tutorial');if(oldTutorial)oldTutorial.before(intro);else home.prepend(intro);
+  guide.hidden=true;
+  artLoad(intro);
+  const end=document.createElement('aside');
+  end.className='practice61-end no-print';end.hidden=true;end.setAttribute('aria-labelledby','practice61-end-title');
+  end.innerHTML='<h3 id="practice61-end-title" tabindex="-1">練習はここまで</h3><p>見本の変更は、実際の施設データに保存されていません。</p><div class="practice61-actions"><button id="practice61-live" type="button">体験を終了して初期設定へ</button><button id="practice61-keep" type="button" class="ghost">見本の帳票を確認する</button></div>';
+  output.querySelector('.card').prepend(end);
+  tourMsg.tabIndex=-1;
+  function focus(el){if(el){el.tabIndex=el.tabIndex<0?-1:el.tabIndex;el.focus({preventScroll:true});el.scrollIntoView({block:'nearest'})}}
+  by('practice61-start').onclick=()=>{end.hidden=true;guide.click();if(tourIndex>=0)focus(tourMsg)};
+  const oldNext=next.onclick;
+  next.onclick=()=>{
+    if(demo&&tourIndex===4){stopTour();end.hidden=false;focus(by('practice61-end-title'));return}
+    oldNext.call(next);if(tourIndex>=0)focus(tourMsg);
+  };
+  for(const control of [exit,reset]){const original=control.onclick;control.onclick=()=>{end.hidden=true;original.call(control)}}
+  by('practice61-live').onclick=()=>{exit.click();setup.click();focus(by('facilityName'))};
+  by('practice61-keep').onclick=()=>{end.hidden=true;const h=output.querySelector('h2');h.tabIndex=-1;focus(h)};
+  const oldSetup=setup.onclick;
+  setup.onclick=()=>{
+    if(demo){
+      if(!confirm('見本の練習を終了し、実際の施設の初期設定に移りますか？ 練習中の変更は保存されません。'))return;
+      exit.click();
+    }
+    oldSetup.call(setup);focus(by('facilityName'));
+  };
+})();
+
 </script></body></html>
