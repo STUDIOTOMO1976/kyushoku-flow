@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>みんなで作ろう学校給食フロー Ver.6.12</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>みんなで作ろう学校給食フロー Ver.6.14</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
 <style>
 :root{--bg:#f3f7fa;--card:#ffffff;--line:#d7e2ea;--ink:#234155;--sub:#5d7283;--blue:#2a6b95;--green:#4a8f73;--yellow:#e9b84c;--pink:#ec96b5;--orange:#e48c41;--soft:#e9f3fa;--shadow:0 10px 24px rgba(35,65,85,.08)}
 *{box-sizing:border-box}
@@ -380,7 +380,7 @@ body #rosterTable th .rosterDate small{font-size:12px;white-space:nowrap}
 @media print{body #print69 svg{border:0!important;box-shadow:none!important;border-radius:0!important}#print69 svg text{letter-spacing:normal!important;line-height:1}}
 </style></head>
 <body>
-<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.12 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
+<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.14 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
 <div class="wrap">
 <nav class="nav no-print" aria-label="メニュー"><button class="active" data-screen="homeScreen">ホーム</button><button data-screen="basicScreen">基本登録</button><button data-screen="dailyScreen">毎日登録</button><button data-screen="outputScreen">PDF印刷</button></nav>
 <section id="homeScreen" class="screen active">
@@ -407,14 +407,14 @@ body #rosterTable th .rosterDate small{font-size:12px;white-space:nowrap}
 <section class="sheet" id="sheetRoute"><h3>作業動線図</h3><div class="kv" id="routeKv"></div><div class="grid2"><div><svg id="routeCanvasPrint" class="routeCanvas" viewBox="0 0 900 520" aria-label="作業動線図印刷"></svg><div class="legend" id="routeLegendPrint"></div></div><div><div class="tableWrap"><table id="routeSheetTable"><thead><tr><th>献立</th><th>食材名</th><th>色</th><th>出発</th><th>到着</th></tr></thead><tbody></tbody></table></div><div class="subcard" style="margin-top:10px"><h4>基本登録の確認</h4><p id="basicSummary" class="muted"></p><img id="kitchenPreviewPrint" class="mapPreview" alt="厨房図面印刷用"></div></div></div></section><section class="sheet" id="sheetPortion"><h3>配缶表</h3><div class="kv" id="portionKv"></div><div id="portionPrint"></div></section></div></div></section>
 <section id="guideScreen" class="screen"><div class="card guidePage"><h2>使い方・注意事項</h2><p>初回はサンプルで開きます。ホームで帳票を選ぶと編集できます。画面右上の「サンプル」から通常の登録に切り替え、基本登録で施設と担当記号を設定します。見本と通常の記録は別々に保存します。<br>ブラウザのデータを消すと保存内容も消えます。別端末に移すときは「データ保存」でJSONを保存し、同じモードで復元します。</p><div class="notice"><strong>大切な注意事項</strong><p>工程表・動線図は仮案であり、衛生上の安全性を自動保証するものではありません。自治体・学校・会社の指定様式とマニュアルを優先し、実際の献立、食数、厨房設備、担当者、時間、衛生管理点を現場責任者が確認・修正してください。</p><p>体験データは実務使用不可です。予定時刻や温度確認のスタンプは実施記録ではありません。実際の測定値・実施時刻は指定の記録簿に記録してください。</p></div><h3>紙の帳票へ書き写す順番</h3><ol class="guideSteps"><li><b>基本情報を合わせる</b>施設名・実施日・献立・食数・担当者を確認します。親子校は学校別の人数と提供時刻も確認します。</li><li><b>見本から下書きを作る</b>各帳票を入力し、確認画面で内容を見ます。誤りは修正画面に戻って直します。</li><li><b>施設指定の用紙に書き写す</b>下記の順番で転記します。指定用紙の項目や色分けが異なる場合は指定様式に合わせます。</li><li><b>責任者と確認する</b>転記漏れや数字の誤り、衛生管理点、食品動線の交差を確認します。必要に応じてExcel出力、PDF保存、印刷を利用します。</li></ol><div class="guideCards"><article><h3>① 勤務シフト表</h3><p>締め日・対象期間 → 担当記号 → 勤務区分 → 開始・終了・休憩 → 実働・日別人数。未設定は出勤とみなさず確認します。</p><button class="ghost" data-guide-sheet="sheetShift">日別シフト表を見る</button><button class="ghost" id="guideRoster">月間・週間シフトへ</button></article><article><h3>② 作業工程表</h3><p>献立・担当者 → 時間軸 → 作業と矢印 → 汚染／非汚染の区分 → 手洗い・交換・温度確認などの衛生管理点。時間と担当の重複を確認します。</p><button class="ghost" data-guide-sheet="sheetProcess">工程表を見る</button></article><article><h3>③ 作業動線図</h3><p>施設指定の厨房平面図 → 食材と献立の凡例 → 食品の経路と矢印 → 配膳先。共通食材も献立別に区別し、交差する場合は時間差と対策を確認します。人の移動を示す図とは別です。</p><button class="ghost" data-guide-sheet="sheetRoute">動線図を見る</button></article><article><h3>④ 配缶表</h3><p>学校・学年・クラス → 人数・係数 → 献立別の配缶量と単位 → 学校別合計・予備・残量。調理後の実測総量、丸め、合計を確認します。</p><button class="ghost" data-guide-sheet="sheetPortion">配缶表を見る</button></article></div><h3>株式会社藤江 独自の人の動きを示す工程表</h3><p>食品の作業動線図とは別の帳票です。社内指定様式の確認後に追加予定です。現時点では未実装のため、既存の社内様式を使用してください。</p><h3>公式マニュアル・参考様式</h3><div class="guideLinks"><a href="https://www.mext.go.jp/a_menu/sports/syokuiku/1321861.htm" target="_blank" rel="noopener noreferrer">文部科学省｜学校給食調理従事者研修マニュアル</a><a href="https://www.mext.go.jp/a_menu/sports/syokuiku/1306690.htm" target="_blank" rel="noopener noreferrer">文部科学省｜調理場における衛生管理＆調理技術マニュアル</a><a href="https://www.pref.gunma.jp/site/kyouiku/5226.html" target="_blank" rel="noopener noreferrer">群馬県｜学校給食運営管理の手引き（工程表・動線図のExcel例）</a></div><h3>データ・AIの取り扱い</h3><p>アレルギー個別対応は別管理です。児童・生徒の氏名、健康情報等を入力せず、AIへの資料添付時も個人情報・社外秘情報を除去してください。AIの読み取り結果は原資料と照合してください。データは端末内に保存されるため、定期的にJSONバックアップを保存してください。</p><button id="guideBack" class="alt">ホームへ戻る</button></div></section></div><div class="toast" id="toast"></div>
 <script>
-/* Muse review patch (Ver.6.12): carry over data saved by Ver.6.0.x.
+/* Muse review patch (Ver.6.14): carry over data saved by Ver.6.0.x.
    Current versions read storage key 'kyushoku_flow_68'; Ver.6.0.x used
    'kyushoku_flow_v4' (named archives: 'kyushoku_archive60:').
    Copy once, only when the new key is absent; never overwrite new data. */
 try{
   if(!localStorage.getItem('kyushoku_flow_68')){
-    var prev612=localStorage.getItem('kyushoku_flow_v4')||localStorage.getItem('kyushoku_flow_v3');
-    if(prev612)localStorage.setItem('kyushoku_flow_68',prev612);
+    var prev614=localStorage.getItem('kyushoku_flow_v4')||localStorage.getItem('kyushoku_flow_v3');
+    if(prev614)localStorage.setItem('kyushoku_flow_68',prev614);
   }
   Object.keys(localStorage).filter(function(k){return k.indexOf('kyushoku_archive60:')===0}).forEach(function(k){
     var nk='kyushoku_archive68:'+k.slice('kyushoku_archive60:'.length);
@@ -2140,7 +2140,7 @@ const desk=el('section','desk68','desk68',`
  <div id="cards68"></div>
  <div id="coach68" class="coach68"><img alt="" src="${ART.shiro}" width="62" height="62"><div><b>はじめての方へ</b><p>見本を使って、4つの帳票の作り方を順番に体験できます。</p></div><button id="learn68">${ic('play')}チュートリアルを始める</button><button id="dismiss68" aria-label="初回案内を閉じる">${ic('x')}</button></div>
  <div class="links68"><button id="settings68">${ic('gear')}基本登録</button><button id="backup68">${ic('save')}CSV・バックアップ</button><button id="manual68">${ic('book')}操作ガイド</button></div>
- <div id="recents68"></div><div class="foot68">STUDIOTOMO　／　Ver.6.12</div>`);
+ <div id="recents68"></div><div class="foot68">STUDIOTOMO　／　Ver.6.14</div>`);
 home.prepend(desk);
 $('#cards68').append(tiles);
 const ordered=[1,4,3,5].map(n=>tiles.querySelector('[data-jump="'+n+'"]'));
@@ -2438,6 +2438,750 @@ window.jpeg69=async id=>{
 const visits=read68(pref68);let selected;
 try{selected=JSON.parse(read68(train68))?.which}catch{}
 if(visits==='sample'||(!stored68&&!visits))loadDemo(selected||'single',false);else showScreen('homeScreen');
+
+
+/* ===== Ver.6.13 改修レイヤー（既存機能は変更せず追加のみ） ===== */
+(function(){
+const Z=s=>document.querySelector(s);
+const safe=(name,fn)=>{try{fn()}catch(e){console.error('Ver6.13 '+name,e)}};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ---------- 1. Excel：計算式・入力規則つきの「編集用」シートを追加 ---------- */
+let xtra613=null;
+const WORKING=['出勤','応援勤務','研修'];
+function cellsBuilder(){
+ const rows=new Map();
+ return {
+  put(r,c,s,v,f){
+   if(!rows.has(r))rows.set(r,new Map());
+   const ref=colName(c)+r;let x;
+   if(f)x=`<c r="${ref}" s="${s}"><f>${xe(f)}</f></c>`;
+   else if(typeof v==='number'&&Number.isFinite(v))x=`<c r="${ref}" s="${s}"><v>${v}</v></c>`;
+   else if(v===undefined||v===null||v==='')x=`<c r="${ref}" s="${s}"/>`;
+   else x=`<c r="${ref}" s="${s}" t="inlineStr"><is><t xml:space="preserve">${xe(String(v))}</t></is></c>`;
+   rows.get(r).set(c,x);
+  },
+  xml(){
+   return [...rows.keys()].sort((a,b)=>a-b).map(r=>`<row r="${r}">${[...rows.get(r).keys()].sort((a,b)=>a-b).map(c=>rows.get(r).get(c)).join('')}</row>`).join('');
+  },
+  last(){return Math.max(1,...rows.keys())}
+ };
+}
+function sheetWrap(b,{cols,dv='',pane=''}){
+ const colXml=`<cols>${cols.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')}</cols>`;
+ return xmlHead+`<worksheet xmlns="${NS}" xmlns:r="${REL}"><sheetPr><tabColor rgb="FFE9B84C"/><pageSetUpPr fitToPage="1"/></sheetPr><dimension ref="A1:${colName(cols.length)}${b.last()}"/><sheetViews><sheetView workbookViewId="0" zoomScale="100">${pane}</sheetView></sheetViews><sheetFormatPr defaultRowHeight="20" customHeight="1"/>${colXml}<sheetData>${b.xml()}</sheetData>${dv}<printOptions horizontalCentered="1"/><pageMargins left="0.4" right="0.4" top="0.5" bottom="0.5" header="0.2" footer="0.2"/><pageSetup paperSize="9" orientation="portrait" fitToWidth="1" fitToHeight="0"/></worksheet>`;
+}
+function timeSerial(t){return validTime(t)?timeToMin(t)/1440:null}
+function dateSerial(iso){const [y,m,d]=iso.split('-').map(Number);return Math.round((Date.UTC(y,m-1,d)-Date.UTC(1899,11,30))/86400000)}
+
+function shiftXml(dates,S){
+ const b=cellsBuilder(),staff=data.basic.staff;
+ b.put(1,1,S.title,'勤務シフト表（編集用・計算式入り）');
+ b.put(2,1,S.label,'施設名');b.put(2,2,S.text,data.basic.facilityName||'');b.put(2,3,S.text,'');b.put(2,4,S.text,'');
+ b.put(2,5,S.label,'期間');b.put(2,6,S.text,(dates[0]||'')+' 〜 '+(dates.at(-1)||''));b.put(2,7,S.text,'');
+ b.put(3,1,S.note,'黄色のセルを書き換えると、実働時間・日別出勤人数・月間合計が自動で再計算されます。印刷用の帳票は左の4シート（オレンジ色のタブが編集用）です。');
+ ['日付','曜日','記号','区分','勤務区分','開始','終了','休憩(分)','実働(時間)','日別出勤人数'].forEach((h,i)=>b.put(5,i+1,S.head,h));
+ const first=6;let r=first;
+ for(const iso of dates){
+  for(const p of staff){
+   const s=rget(iso,p)||runset(p);const w=working(s)&&rvalid(s);
+   b.put(r,1,S.inDate,dateSerial(iso));
+   b.put(r,2,S.calcText,null,`CHOOSE(WEEKDAY(A${r}),"日","月","火","水","木","金","土")`);
+   b.put(r,3,S.text2,p.code||'');
+   b.put(r,4,S.text2,p.type||'');
+   b.put(r,5,S.inText,s.status||'未設定');
+   b.put(r,6,S.inTime,w?timeSerial(s.start):null);
+   b.put(r,7,S.inTime,w?timeSerial(s.end):null);
+   b.put(r,8,S.inInt,w?Number(s.breakMin||0):null);
+   r++;
+  }
+ }
+ const last=Math.max(first,r-1);
+ for(let i=first;i<=last;i++){
+  b.put(i,9,S.calcDec,null,`IF(AND(OR(E${i}="出勤",E${i}="応援勤務",E${i}="研修"),ISNUMBER(F${i}),ISNUMBER(G${i}),G${i}>F${i}),ROUND((G${i}-F${i})*24-N(H${i})/60,2),0)`);
+  b.put(i,10,S.calcInt,null,`COUNTIFS($A$${first}:$A$${last},A${i},$I$${first}:$I$${last},">0")`);
+ }
+ b.put(5,12,S.head,'記号');b.put(5,13,S.head,'実働合計(時間)');b.put(5,14,S.head,'出勤日数');
+ staff.forEach((p,i)=>{const rr=6+i;
+  b.put(rr,12,S.text2,p.code||'');
+  b.put(rr,13,S.calcDec,null,`SUMIFS($I$${first}:$I$${last},$C$${first}:$C$${last},L${rr})`);
+  b.put(rr,14,S.calcInt,null,`COUNTIFS($C$${first}:$C$${last},L${rr},$I$${first}:$I$${last},">0")`);
+ });
+ const tr=6+staff.length;
+ b.put(tr,12,S.label,'全員');b.put(tr,13,S.calcDec,null,`SUM(M6:M${tr-1})`);b.put(tr,14,S.calcInt,null,`SUM(N6:N${tr-1})`);
+ const dv=`<dataValidations count="3">`+
+  `<dataValidation type="list" allowBlank="1" showErrorMessage="1" errorTitle="勤務区分" error="一覧から選んでください" sqref="E${first}:E${last}"><formula1>"出勤,公休,有給,欠勤,応援勤務,研修,未設定"</formula1></dataValidation>`+
+  `<dataValidation type="time" operator="between" allowBlank="1" showErrorMessage="1" errorTitle="時刻" error="0:00〜23:59の時刻で入力してください" sqref="F${first}:G${last}"><formula1>0</formula1><formula2>0.999988</formula2></dataValidation>`+
+  `<dataValidation type="whole" operator="between" allowBlank="1" showErrorMessage="1" errorTitle="休憩" error="0〜600分の整数で入力してください" sqref="H${first}:H${last}"><formula1>0</formula1><formula2>600</formula2></dataValidation>`+
+  `</dataValidations>`;
+ return sheetWrap(b,{cols:[13,6,8,12,12,9,9,10,12,14,3,8,14,10],dv,pane:'<pane ySplit="5" topLeftCell="A6" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="E6" sqref="E6"/>'});
+}
+
+function portionXml(S){
+ const b=cellsBuilder();
+ b.put(1,1,S.title,'配缶表（編集用・計算式入り）');
+ b.put(2,1,S.label,'施設名');b.put(2,2,S.text,data.basic.facilityName||'');b.put(2,3,S.text,'');
+ b.put(2,4,S.label,'日付');b.put(2,5,S.text,data.daily.date||'');
+ b.put(3,1,S.note,'黄色のセル（実測総量・予備量・人数・係数）を書き換えると配缶量が再計算されます。「差」が0でない場合は端数の調整が必要です。');
+ let r=5;
+ for(const p of data.daily.portions){
+  const a=allocation(p);
+  b.put(r,1,S.label,p.name||'（献立名なし）');
+  if(a.error){b.put(r+1,1,S.note,'入力不足のため省略：'+a.error);r+=4;continue}
+  const mul=p.unit==='kg'||p.unit==='L'?1000:1,dig=mul===1000?2:0;
+  const rt=r+1,rd=r+2,hd=r+3,f=r+4,l=f+a.rows.length-1,tot=l+1;
+  b.put(rt,1,S.label,'実測総量');b.put(rt,2,S.inDec,num(p.total));b.put(rt,3,S.text2,p.unit||'');
+  b.put(rt,4,S.label,'予備量');b.put(rt,5,S.inDec,num(p.reserve)||0);b.put(rt,6,S.text2,p.unit||'');
+  b.put(rd,1,S.label,'配缶対象量');b.put(rd,2,S.calcDec,null,`B${rt}-E${rt}`);b.put(rd,3,S.text2,p.unit||'');
+  ['クラス','人数','係数','配缶量','アプリ計算値','差'].forEach((h,i)=>b.put(hd,i+1,S.head,h));
+  a.rows.forEach((c,i)=>{const rr=f+i;
+   b.put(rr,1,S.text2,c.name||'');
+   b.put(rr,2,S.inInt,num(c.count));
+   b.put(rr,3,S.inDec,num(c.factor));
+   b.put(rr,4,S.calcDec,null,`IFERROR(ROUND($B$${rd}*B${rr}*C${rr}/SUMPRODUCT($B$${f}:$B$${l},$C$${f}:$C$${l}),${dig}),0)`);
+   b.put(rr,5,S.text2,c.amount/mul);
+   b.put(rr,6,S.calcDec,null,`ROUND(D${rr}-E${rr},2)`);
+  });
+  b.put(tot,1,S.label,'合計');b.put(tot,2,S.calcInt,null,`SUM(B${f}:B${l})`);b.put(tot,3,S.text2,'');
+  b.put(tot,4,S.calcDec,null,`SUM(D${f}:D${l})`);b.put(tot,5,S.calcDec,null,`SUM(E${f}:E${l})`);b.put(tot,6,S.calcDec,null,`ROUND(SUM(F${f}:F${l}),2)`);
+  b.put(tot+1,1,S.label,'対象量との差');b.put(tot+1,4,S.calcDec,null,`ROUND(D${tot}-B${rd},2)`);
+  r=tot+4;
+ }
+ const dv=`<dataValidations count="2"><dataValidation type="decimal" operator="greaterThanOrEqual" allowBlank="1" showErrorMessage="1" errorTitle="数値" error="0以上の数値を入力してください" sqref="B5:C${Math.max(6,r)}"><formula1>0</formula1></dataValidation><dataValidation type="decimal" operator="greaterThanOrEqual" allowBlank="1" showErrorMessage="1" errorTitle="数値" error="0以上の数値を入力してください" sqref="E5:E${Math.max(6,r)}"><formula1>0</formula1></dataValidation></dataValidations>`;
+ return sheetWrap(b,{cols:[16,12,10,14,16,10],dv});
+}
+
+function inject613(files,ctx){
+ const defs=[];
+ let st=files['xl/styles.xml'];
+ const cnt=t=>+st.match(new RegExp('<'+t+' count="(\\d+)"'))[1];
+ const F0=cnt('fonts'),L0=cnt('fills'),B0=cnt('borders'),X0=cnt('cellXfs');
+ const font=(b,sz,c)=>`<font>${b?'<b/>':''}<sz val="${sz}"/><color rgb="FF${c}"/><name val="Yu Gothic"/><family val="2"/></font>`;
+ const fonts=[font(0,11,'14171C'),font(1,11,'14171C'),font(1,15,'14171C'),font(1,11,'FFFFFF'),font(0,9,'5D7283')];
+ const fill=c=>`<fill><patternFill patternType="solid"><fgColor rgb="FF${c}"/><bgColor indexed="64"/></patternFill></fill>`;
+ const fills=[fill('2A6B95'),fill('FFF8D6'),fill('EAF3F8')];
+ const bd=`<border><left style="thin"><color rgb="FF9AA7B0"/></left><right style="thin"><color rgb="FF9AA7B0"/></right><top style="thin"><color rgb="FF9AA7B0"/></top><bottom style="thin"><color rgb="FF9AA7B0"/></bottom><diagonal/></border>`;
+ const xf=(nf,f,fl,bo,h,wr)=>`<xf numFmtId="${nf}" fontId="${F0+f}" fillId="${fl<0?0:L0+fl}" borderId="${bo<0?0:B0+bo}" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="${h}" vertical="center" wrapText="${wr?1:0}"/></xf>`;
+ const xfs=[
+  xf(0,2,-1,-1,'left'),   //0 title
+  xf(0,3,0,0,'center',1),  //1 head
+  xf(0,1,-1,0,'left'),     //2 label
+  xf(0,0,-1,0,'left'),     //3 text
+  xf(0,0,1,0,'center'),    //4 inText
+  xf(166,0,1,0,'center'),  //5 inDate
+  xf(167,0,1,0,'center'),  //6 inTime
+  xf(1,0,1,0,'center'),    //7 inInt
+  xf(168,0,1,0,'center'),  //8 inDec
+  xf(168,0,2,0,'center'),  //9 calcDec
+  xf(1,0,2,0,'center'),    //10 calcInt
+  xf(0,0,2,0,'center'),    //11 calcText
+  xf(0,4,-1,-1,'left'),    //12 note
+  xf(0,0,-1,0,'center')    //13 text2
+ ];
+ const S={title:X0,head:X0+1,label:X0+2,text:X0+3,inText:X0+4,inDate:X0+5,inTime:X0+6,inInt:X0+7,inDec:X0+8,calcDec:X0+9,calcInt:X0+10,calcText:X0+11,note:X0+12,text2:X0+13};
+ const bump=(tag,n,extra)=>{st=st.replace(new RegExp('<'+tag+' count="\\d+"'),'<'+tag+' count="'+n+'"').replace('</'+tag+'>',extra+'</'+tag+'>')};
+ bump('fonts',F0+fonts.length,fonts.join(''));bump('fills',L0+fills.length,fills.join(''));bump('borders',B0+1,bd);bump('cellXfs',X0+xfs.length,xfs.join(''));
+ const nfs='<numFmt numFmtId="166" formatCode="yyyy/m/d"/><numFmt numFmtId="167" formatCode="h:mm"/><numFmt numFmtId="168" formatCode="0.00"/>';
+ const nc=cnt('numFmts');bump('numFmts',nc+3,nfs);
+ files['xl/styles.xml']=st;
+ if(ctx.ids.includes('sheetShift'))defs.push(['勤務シフト編集用',shiftXml(ctx.dates,S)]);
+ if(ctx.ids.includes('sheetPortion'))defs.push(['配缶編集用',portionXml(S)]);
+ if(!defs.length)return;
+ let wb=files['xl/workbook.xml'],rel=files['xl/_rels/workbook.xml.rels'],ct=files['[Content_Types].xml'];
+ let n=(wb.match(/<sheet /g)||[]).length;
+ for(const [title,xml] of defs){
+  n++;const path='xl/worksheets/sheet'+n+'.xml';
+  files[path]=xml;
+  wb=wb.replace('</sheets>',`<sheet name="${title}" sheetId="${n}" r:id="rIdEdit${n}"/></sheets>`);
+  rel=rel.replace('</Relationships>',`<Relationship Id="rIdEdit${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${n}.xml"/></Relationships>`);
+  ct=ct.replace('</Types>',`<Override PartName="/${path}" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>`);
+ }
+ wb=wb.replace('</workbook>','<calcPr fullCalcOnLoad="1"/></workbook>');
+ files['xl/workbook.xml']=wb;files['xl/_rels/workbook.xml.rels']=rel;files['[Content_Types].xml']=ct;
+}
+
+safe('excel',()=>{
+ const mx0=makeXlsx612;
+ makeXlsx612=async function(ids=Object.keys(names69),range=null){
+  const dates=range||rdates(...rperiod(rclosing(rparse(data.daily.date),rclose()),rclose()));
+  xtra613={ids,dates};
+  try{return await mx0.call(this,ids,range)}finally{xtra613=null}
+ };
+ const zs0=zipStore;
+ zipStore=function(files){
+  if(xtra613&&files&&files['xl/workbook.xml']){try{inject613(files,xtra613)}catch(e){console.error('編集用シート追加失敗',e)}}
+  return zs0(files)
+ };
+});
+
+/* ---------- 2. かんたん出力パネル（帳票出力画面の先頭） ---------- */
+function formatNow(){return typeof format67==='function'?format67():'mext'}
+async function saveXlsx613(ids,label){
+ const st=Z('#easyMsg613');
+ try{
+  st.textContent='Excelを作成中です…少しお待ちください';
+  const blob=await makeXlsx(ids);
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=`給食FLOW_${label}_${formatName67()}_${demo?'体験_':''}${fileDate()}.xlsx`;
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+  st.textContent='Excel保存を開始しました。ダウンロードされたファイルを開いてください。';
+  toast('Excel保存を開始しました');
+ }catch(e){st.textContent='Excel出力に失敗：'+e.message;alert('Excel出力に失敗しました：'+e.message)}
+}
+safe('easyOut',()=>{
+ const host=Z('#outputScreen .card');if(!host||Z('#easyOut613'))return;
+ const box=document.createElement('section');box.id='easyOut613';box.className='easy613 no-print';
+ box.innerHTML=`<h3>かんたん出力</h3>
+ <div class="easyStep"><b>1</b><span>様式を選ぶ</span></div>
+ <div class="seg613" role="radiogroup" aria-label="作業工程表の様式"><button type="button" data-fmt="fujie">藤江Ver</button><button type="button" data-fmt="mext">文科省Ver</button></div>
+ <div class="easyStep"><b>2</b><span>出力する</span></div>
+ <div class="easyBtns">
+  <button type="button" id="easyXlsxAll613" class="bigBtn">4帳票をまとめてExcel保存</button>
+  <button type="button" id="easyPrint613" class="bigBtn alt">4帳票をPDF印刷・保存</button>
+ </div>
+ <details class="easyOne"><summary>1帳票ずつ出力する</summary><div class="easyBtns four">
+  <button type="button" class="ghost" data-one="sheetShift">勤務シフト表</button>
+  <button type="button" class="ghost" data-one="sheetProcess">作業工程表</button>
+  <button type="button" class="ghost" data-one="sheetRoute">作業動線図</button>
+  <button type="button" class="ghost" data-one="sheetPortion">配缶表</button></div></details>
+ <p id="easyMsg613" class="muted" aria-live="polite">Excelの「編集用」シートでは、時間や重量を書き換えると自動計算されます。</p>`;
+ const anchor=Z('#outputScreen .printBar610');if(anchor)anchor.before(box);else host.append(box);
+ const paint=()=>box.querySelectorAll('[data-fmt]').forEach(b=>b.classList.toggle('on',b.dataset.fmt===formatNow()));
+ box.querySelectorAll('[data-fmt]').forEach(b=>b.onclick=()=>{const sel=Z('#formatOut67');if(sel){sel.value=b.dataset.fmt;sel.dispatchEvent(new Event('change'))}else data.basic.processFormat67=b.dataset.fmt;paint()});
+ Z('#easyXlsxAll613').onclick=()=>saveXlsx613(Object.keys(names69),'4帳票');
+ Z('#easyPrint613').onclick=()=>{const c=Z('#printChoice');if(c)c.value='all';Z('#printAll').click()};
+ box.querySelectorAll('[data-one]').forEach(b=>b.onclick=()=>saveXlsx613([b.dataset.one],names69[b.dataset.one]));
+ paint();
+ const prev=showScreen;showScreen=function(id){prev(id);if(id==='outputScreen')paint()};
+});
+
+/* ---------- 3. ホーム：最短ルート ---------- */
+safe('home',()=>{
+ const desk=Z('#desk68');if(!desk||Z('#quick613'))return;
+ const q=document.createElement('section');q.id='quick613';q.className='quick613 no-print';
+ q.innerHTML=`<h2>帳票を出力する</h2><p class="muted">入力が終わったら、4帳票をそのままExcelやPDFで保存できます。</p>
+ <div class="easyBtns"><button type="button" id="quickXlsx613" class="bigBtn">4帳票をExcelで保存</button><button type="button" id="quickOut613" class="bigBtn alt">確認・PDF印刷へ</button></div><p id="quickMsg613" class="muted" aria-live="polite"></p>`;
+ const anchor=Z('#cards68');if(anchor)anchor.after(q);else desk.append(q);
+ Z('#quickXlsx613').onclick=async()=>{await saveXlsx613(Object.keys(names69),'4帳票');const m=Z('#easyMsg613');if(m)Z('#quickMsg613').textContent=m.textContent};
+ Z('#quickOut613').onclick=()=>{showScreen('outputScreen');renderOutput();window.scrollTo(0,0)};
+});
+
+/* ---------- 4. AIコピペを3ステップに ---------- */
+function extractJson(raw){
+ let t=String(raw||'').trim().replace(/```(?:json)?/gi,'').trim();
+ const a=t.indexOf('{'),b=t.lastIndexOf('}'),c=t.indexOf('['),d=t.lastIndexOf(']');
+ if(a>=0&&b>a&&(c<0||a<c))return t.slice(a,b+1);
+ if(c>=0&&d>c)return '{"items":'+t.slice(c,d+1)+'}';
+ return t;
+}
+safe('ai',()=>{
+ const ta=Z('#scanAnswer'),rev=Z('#scanReview'),kind=Z('#scanKind');if(!ta||!rev||!kind)return;
+ const panel=kind.closest('.subcard');
+ panel.classList.add('ai613');
+ const h=panel.querySelector('h3');if(h)h.textContent='AIで資料を読み取って自動入力';
+ const guide=document.createElement('ol');guide.className='aiSteps613';
+ guide.innerHTML=`<li><b>1</b><div><strong>資料の種類を選び、「指示文をコピーしてAIを開く」</strong><small>個人名・児童情報は消した資料だけを使ってください</small></div></li><li><b>2</b><div><strong>AIに指示文を貼り付け、資料（画像・PDF）を添付</strong><small>このアプリから資料は送信されません</small></div></li><li><b>3</b><div><strong>AIの回答をコピーして「回答を貼り付けて確認」</strong><small>説明文つきでもOK。JSON部分を自動で取り出します</small></div></li>`;
+ kind.closest('label').before(guide);
+ // 指示文を明確化
+ const upd0=scanPromptUpdate;
+ const upd=function(){upd0();const e=Z('#scanPrompt');if(e)e.value=e.value.replace('次のJSON形式だけで返してください。','次のJSON形式だけで返してください（前置き・説明・コードブロック記号は不要）。')};
+ scanPromptUpdate=upd;kind.onchange=upd;upd();
+ // ボタン
+ const row=Z('#copyScan').closest('.actionRow');
+ const go=document.createElement('button');go.type='button';go.id='copyOpen613';go.className='bigBtn';go.textContent='指示文をコピーしてChatGPTを開く';
+ row.prepend(go);
+ go.onclick=async()=>{try{await navigator.clipboard.writeText(Z('#scanPrompt').value);toast('指示文をコピーしました。ChatGPTに貼り付けてください')}catch(e){Z('#scanPrompt').select();toast('指示文を選択しました。コピーしてください')}window.open('https://chatgpt.com/','_blank','noopener,noreferrer')};
+ Z('#copyScan').textContent='指示文だけコピー';
+ const paste=document.createElement('button');paste.type='button';paste.id='pasteReview613';paste.className='bigBtn alt';paste.textContent='回答を貼り付けて確認';
+ rev.before(paste);rev.textContent='入力欄の内容を確認';
+ const run=()=>{ta.value=extractJson(ta.value);rev.click()};
+ paste.onclick=async()=>{
+  try{const t=await navigator.clipboard.readText();if(!t.trim())throw Error('empty');ta.value=t;run();toast('貼り付けて確認しました')}
+  catch(e){ta.focus();toast('下の入力欄に貼り付けてから「入力欄の内容を確認」を押してください')}
+ };
+ const rev0=rev.onclick;rev.onclick=()=>{ta.value=extractJson(ta.value);rev0()};
+ // 専用プロンプト側
+ const c2=Z('#aiCopy59');if(c2){const g2=document.createElement('button');g2.type='button';g2.className='bigBtn';g2.textContent='コピーしてChatGPTを開く';c2.after(g2);c2.textContent='指示文だけコピー';g2.onclick=async()=>{try{await navigator.clipboard.writeText(Z('#aiPrompt59').value);toast('コピーしました。ChatGPTに貼り付けてください')}catch(e){Z('#aiPrompt59').select()}window.open('https://chatgpt.com/','_blank','noopener,noreferrer')}}
+ const adv=panel.closest('details');if(adv&&!sessionStorage.getItem('ai613')){try{sessionStorage.setItem('ai613','1')}catch(e){}}
+});
+
+/* ---------- 5. デザイン・操作性 ---------- */
+safe('css',()=>{
+ const st=document.createElement('style');st.id='design613';
+ st.textContent=`
+:root{--bg:#f5f8fa;--line:#dbe5ec;--radius613:16px}
+body{background:var(--bg);-webkit-text-size-adjust:100%}
+button{min-height:46px;border-radius:12px;box-shadow:none;font-weight:700;letter-spacing:.02em;transition:filter .15s,transform .05s}
+button:hover{filter:brightness(1.05)}button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+input,select,textarea{min-height:46px;font-size:16px;border-radius:10px}
+.card{border-radius:var(--radius613);box-shadow:0 2px 10px rgba(35,65,85,.06)}
+.subcard{border-radius:14px}
+.header{background:linear-gradient(135deg,#27607f,#3a83ad)}
+.bigBtn{min-height:56px;font-size:17px;width:100%;padding:14px 18px}
+.easy613,.quick613{border:2px solid #cfe2ee;background:linear-gradient(180deg,#f3f9fd,#fff);border-radius:var(--radius613);padding:16px;margin:12px 0}
+.easy613 h3,.quick613 h2{margin:0 0 10px;font-size:20px}
+.easyStep{display:flex;align-items:center;gap:10px;margin:12px 0 8px;font-weight:700}
+.easyStep b,.quickSteps b,.aiSteps613 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:14px;flex:none}
+.seg613{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#e6eef4;border-radius:14px;padding:5px}
+.seg613 button{background:transparent;color:var(--ink);min-height:48px}
+.seg613 button.on{background:#fff;color:var(--blue);box-shadow:0 1px 4px rgba(35,65,85,.18)}
+.easyBtns{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.easyBtns.four{grid-template-columns:repeat(4,1fr);margin-top:10px}
+.easyOne{margin-top:12px}.easyOne summary{cursor:pointer;font-weight:700;color:var(--blue);padding:8px 0}
+.quickSteps{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.quickSteps li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;font-weight:700;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.quickSteps small,.aiSteps613 small{font-weight:400;color:var(--sub);font-size:12.5px;line-height:1.4}
+.aiSteps613{list-style:none;margin:8px 0 14px;padding:0;display:grid;gap:8px}
+.aiSteps613 li{display:flex;gap:10px;align-items:flex-start;background:#f3f9fd;border:1px solid #d5e5ef;border-radius:12px;padding:10px}
+.aiSteps613 div{display:flex;flex-direction:column;gap:2px}
+.ai613 #scanPrompt{font-size:13px}
+.ai613 .actionRow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ai613 .actionRow .bigBtn{grid-column:1/-1}
+@media(max-width:760px){
+ .easyBtns,.easyBtns.four{grid-template-columns:1fr}
+ .quickSteps{grid-template-columns:1fr 1fr}
+ .wrap{padding-bottom:92px}
+ .nav{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:50;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(35,65,85,.1);gap:4px}
+ .nav button{min-height:52px;font-size:13px;padding:6px 2px;border:none;border-radius:10px}
+ .titleRow h1{font-size:24px}
+}
+@media print{.easy613,.quick613{display:none!important}}
+`;
+ document.head.append(st);
+});
+
+/* ---------- 6. バージョン表示 ---------- */
+safe('ver',()=>{document.querySelectorAll('.foot68,.headrow small').forEach(e=>{e.textContent=e.textContent.replace('6.12','6.13')})});
+})();
+
+
+/* ===== Ver.6.14 改修レイヤー：紙からデータ化（AIスキャン）／釜表／固定の流れ ===== */
+(function(){
+const Z=s=>document.querySelector(s),ZA=s=>[...document.querySelectorAll(s)];
+const safe=(name,fn)=>{try{fn()}catch(e){console.error('Ver6.14 '+name,e)}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const commit614=(fn,msg)=>{try{checkpoint()}catch(e){}fn();save();if(msg)toast(msg)};
+const CIRC=['①','②','③','④','⑤','⑥','⑦','⑧'];
+
+/* ================= A. 釜表 ================= */
+function kettleCountAuto(){
+ try{const n=data.basic.zones.filter(z=>eqType(z)==='kettle').length;if(n>0)return Math.min(8,n)}catch(e){}
+ return 3;
+}
+function kettleN(){const v=Number(data.basic.kettleCount614);return Number.isInteger(v)&&v>=1&&v<=8?v:kettleCountAuto()}
+function kettles(){
+ const d=data.daily;
+ if(!Array.isArray(d.kettles614)){
+  d.kettles614=demo?[{steps:['つみれ汁のだし','具材を煮る','つみれ汁']},{steps:['ゆで野菜','ごま和えの野菜']},{steps:[]}]:[];
+ }
+ return d.kettles614;
+}
+function kettleOn(){return data.basic.kettleSheet614!==false}
+function kettleStripSvg(W,y0,blank,scale){
+ const N=kettleN(),cols=N<=3?N:Math.ceil(N/2),rows=Math.ceil(N/cols),cellW=(W-24)/cols,cellH=92,top=44;
+ const band=top+rows*cellH+14,ks=kettles();let s='';
+ s+=`<rect x="2" y="${y0}" width="${W-4}" height="${band-8}" fill="#fff" stroke="#24292e" stroke-width="2"/>`;
+ s+=text69(10,y0+4,560,top-8,'釜表　（丸の数字＝釜の番号　右に使う順番）',25,720);
+ for(let i=0;i<N;i++){
+  const c=i%cols,r=Math.floor(i/cols),x=12+c*cellW,y=y0+top+r*cellH;
+  s+=`<circle cx="${x+42}" cy="${y+cellH/2-4}" r="36" fill="#fff" stroke="#24292e" stroke-width="2.6"/>`;
+  s+=text69(x+6,y+cellH/2-4-30,72,60,CIRC[i]||String(i+1),38,760);
+  const steps=blank?[]:(ks[i]?.steps||[]);
+  const t=steps.length?steps.map(v=>String(v)).join(' → '):'';
+  s+=text69(x+86,y+4,cellW-96,cellH-14,t,20,640,'#203f60');
+  if(!t)s+=`<line x1="${x+90}" y1="${y+cellH-22}" x2="${x+cellW-16}" y2="${y+cellH-22}" stroke="#9aa7b0" stroke-width="1.4" stroke-dasharray="4 4"/>`;
+ }
+ return {svg:s,band};
+}
+safe('kettle-render',()=>{
+ const r0=route69;
+ route69=function(blank,big){
+  const out=r0(blank,big);
+  if(!kettleOn())return out;
+  return out.map(svg=>{
+   try{
+    const m=svg.match(/<svg [^>]*?width="([\d.]+)" height="([\d.]+)" viewBox="(-?[\d.]+) (-?[\d.]+) ([\d.]+) ([\d.]+)"/);
+    if(!m)return svg;
+    const vbX=+m[3],vbY=+m[4],vbW=+m[5],vbH=+m[6],W=vbW-8,H=vbY+vbH-4+0;
+    const y0=vbY+vbH-4+2;   // 図面の下端のすぐ下
+    const {svg:strip,band}=kettleStripSvg(W,y0,blank,1);
+    let res=svg.replace(`height="${m[2]}" viewBox="${m[3]} ${m[4]} ${m[5]} ${m[6]}"`,`height="${+m[2]+band}" viewBox="${m[3]} ${m[4]} ${m[5]} ${vbH+band}"`);
+    res=res.replace(/<\/svg>\s*$/,`<rect x="${vbX}" y="${y0-2}" width="${vbW}" height="${band+6}" fill="#fff"/>`+strip+'</svg>');
+    return res;
+   }catch(e){console.error('釜表の描画に失敗',e);return svg}
+  });
+ };
+});
+
+safe('kettle-editor',()=>{
+ const host=Z('#routeTable')?.closest('.subcard');if(!host||Z('#kettle614'))return;
+ const box=document.createElement('div');box.id='kettle614';box.className='kettle614';
+ box.innerHTML=`<h4>釜表（釜の使う順番）</h4>
+ <p class="muted">作業動線図の下に、釜の丸と「使う順番」が印刷されます。<br>例：①釜　鶏ガラ → ルー作り → カレールー</p>
+ <div class="kHead"><label class="chk614"><input type="checkbox" id="kSw614"> 動線図に釜表をつける</label><label>釜の数<select id="kN614"></select></label></div>
+ <div id="kRows614"></div>`;
+ host.append(box);
+ const sel=Z('#kN614');sel.innerHTML=[1,2,3,4,5,6,7,8].map(n=>`<option value="${n}">${n}つ</option>`).join('');
+ const parse=t=>String(t||'').split(/\s*(?:→|＞|>|->|、|,|\n)\s*/).map(v=>v.trim()).filter(Boolean).slice(0,12);
+ function draw(){
+  Z('#kSw614').checked=kettleOn();sel.value=String(kettleN());
+  const ks=kettles(),N=kettleN(),dishes=data.daily.dishes.map(d=>d.name).filter(n=>n&&n.trim());
+  Z('#kRows614').innerHTML=Array.from({length:N},(_,i)=>{
+   const v=(ks[i]?.steps||[]).join(' → ');
+   return `<div class="kRow614"><span class="kNo614">${CIRC[i]}</span><div class="kBody614"><input data-ki="${i}" type="text" value="${esc(v)}" placeholder="使う順に「→」でつなぐ　例：鶏ガラ → ルー作り → カレールー" aria-label="${i+1}番の釜の使う順番"><div class="chips614">${dishes.map(n=>`<button type="button" class="chip614" data-kadd="${i}" data-n="${esc(n)}">＋${esc(n)}</button>`).join('')}${v?`<button type="button" class="chip614 clr" data-kclr="${i}">消す</button>`:''}</div></div></div>`}).join('');
+ }
+ function setSteps(i,steps){const ks=kettles();while(ks.length<=i)ks.push({steps:[]});ks[i].steps=steps;persist()}
+ box.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id==='kSw614'){data.basic.kettleSheet614=t.checked;persist();return}
+  if(t.id==='kN614'){data.basic.kettleCount614=Number(t.value);persist();draw();return}
+  if(t.dataset.ki!==undefined){setSteps(+t.dataset.ki,parse(t.value));draw()}
+ });
+ box.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.kadd!==undefined){const i=+b.dataset.kadd,ks=kettles();setSteps(i,[...(ks[i]?.steps||[]),b.dataset.n]);draw();toast('追加しました')}
+  if(b.dataset.kclr!==undefined){setSteps(+b.dataset.kclr,[]);draw()}
+ });
+ const r0=renderAll;renderAll=function(){r0();try{draw()}catch(e){}};
+ draw();
+});
+
+/* ================= B. 固定の流れ（牛乳など毎日同じ動線） ================= */
+function fixedList(){if(!Array.isArray(data.basic.fixedRoutes614))data.basic.fixedRoutes614=[];return data.basic.fixedRoutes614}
+function zoneName(id){return data.basic.zones.find(z=>z.id===id)?.name||'?'}
+function addFixedToToday(){
+ const d=data.daily;let n=0;
+ for(const f of fixedList()){
+  const ids=f.path.filter(id=>data.basic.zones.some(z=>z.id===id));
+  if(ids.length<2)continue;
+  let dish=d.dishes.find(x=>x.name===f.dish);
+  if(!dish){dish={id:uid(),name:f.dish||f.food,ingredients:'',method:'',zoneType:'未確認'};d.dishes=d.dishes.filter(x=>x.name.trim()||x.ingredients);d.dishes.push(dish)}
+  for(let i=0;i<ids.length-1;i++){
+   if(d.routes.some(r=>r.dishId===dish.id&&r.food===f.food&&r.fromId===ids[i]&&r.toId===ids[i+1]&&r.stage===f.stage))continue;
+   d.routes.push({id:uid(),dishId:dish.id,food:f.food,color:f.color||'#4a86e8',fromId:ids[i],toId:ids[i+1],stage:f.stage||'調理前',via:''});n++;
+  }
+ }
+ return n;
+}
+safe('fixed-ui',()=>{
+ const host=Z('#routeTable')?.closest('.subcard');if(!host||Z('#fixed614'))return;
+ const box=document.createElement('div');box.id='fixed614';box.className='kettle614';
+ box.innerHTML=`<h4>毎日同じ流れ（牛乳など）</h4><p class="muted">基本登録でスキャンした「いつもの流れ」です。内容を確認して、今日の動線に入れられます。</p><div id="fixedList614"></div><button type="button" id="fixedAdd614" class="ghost">いつもの流れを今日の動線に入れる</button>`;
+ host.append(box);
+ function draw(){
+  const L=fixedList();
+  Z('#fixedList614').innerHTML=L.length?L.map((f,i)=>`<div class="fRow614"><b>${esc(f.food||f.dish)}</b><span>${f.path.map(id=>esc(zoneName(id))).join(' → ')}</span><small>${esc(f.stage||'調理前')}</small><button type="button" class="chip614 clr" data-fdel="${i}">削除</button></div>`).join(''):'<p class="muted">まだありません。「紙からデータ化」→「3 いつもの動線」で登録できます。</p>';
+  Z('#fixedAdd614').hidden=!L.length;
+ }
+ box.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='fixedAdd614'){commit614(()=>{const n=addFixedToToday();toast(n?n+'本の動線を入れました':'すでに入っています')});}
+  if(b.dataset.fdel!==undefined){commit614(()=>{fixedList().splice(+b.dataset.fdel,1)},'削除しました')}
+ });
+ const r0=renderAll;renderAll=function(){r0();try{draw()}catch(e){}};
+ draw();
+ const ar=Z('#autoRoute');if(ar){const o=ar.onclick;ar.onclick=function(ev){const r=o&&o.call(this,ev);try{const n=addFixedToToday();if(n){persist();renderAll();toast('いつもの流れ（'+n+'本）も入れました')}}catch(e){console.error(e)}return r}}
+});
+
+/* ================= C. 紙からデータ化（AIスキャン） ================= */
+const NG='個人情報（児童・生徒・園児の氏名、アレルギー、健康情報）は出力しない。推測はせず、読めない値はnullにする。';
+function extractJson(raw){
+ let t=String(raw||'').trim().replace(/```(?:json)?/gi,'').trim();
+ const a=t.indexOf('{'),b=t.lastIndexOf('}'),c=t.indexOf('['),d=t.lastIndexOf(']');
+ if(a>=0&&b>a&&(c<0||a<c))return t.slice(a,b+1);
+ if(c>=0&&d>c)return t.slice(c,d+1);
+ return t;
+}
+const hhmm=t=>{const m=String(t||'').match(/^(\d{1,2}):(\d{2})$/);return m&&+m[1]<24&&+m[2]<60?(m[1].padStart(2,'0')+':'+m[2]):''};
+const hm=t=>{const v=hhmm(t);return v?String(+v.slice(0,2))+v.slice(2):''};
+const str=v=>typeof v==='string'&&v.trim()?v.trim().slice(0,200):'';
+const FIXED_RE=/牛乳|ミルク|パン|ごはん|ご飯|米飯|炊飯|ライス/;
+function findZone(name){
+ const n=String(name||'').normalize('NFKC').replace(/\s/g,'');if(!n)return null;
+ const zs=data.basic.zones,nz=z=>String(z.name||'').normalize('NFKC').replace(/\s/g,'');
+ return zs.find(z=>nz(z)===n)||zs.find(z=>nz(z)&&(nz(z).includes(n)||n.includes(nz(z))))||null;
+}
+
+const TASKS=[
+ {id:'shift',num:1,where:'basic',title:'いまのシフト表',lead:'担当者と役職を登録します',
+  paper:'いま使っているシフト表（名前・役職・勤務時間が見える部分）',
+  tip:'月全体でなく、上の「氏名・職位・勤務形態」の欄が写っていればOKです。',
+  opts:[{id:'name',label:'名前も読み取る（この端末の中だけに保存。帳票には記号で出ます）',on:true}],
+  prompt:o=>`添付したシフト表の画像から、担当者の一覧を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}${o.name?'':'担当者の氏名は出力せず、nameはnullにする。'}positionは「チーフ」「サブチーフ」「社員」「契約社員」「スタッフ」のどれか（パート・アルバイトはスタッフ）。勤務時間は24時間表記のHH:MM。形式：\n{"staff":[{"name":"氏名またはnull","position":"チーフ","start":"07:00","end":"16:00","breakMinutes":60}]}`,
+  review(j,o){
+   const a=Array.isArray(j?.staff)?j.staff:null;if(!a||!a.length)throw Error('「staff」の一覧が見つかりません');
+   const types=['チーフ','サブチーフ','社員','契約社員','スタッフ'];
+   return a.slice(0,40).map((v,i)=>{const pos=types.includes(v.position)?v.position:(/パート|アルバイト/.test(v.position||'')?'スタッフ':'');
+    return {name:o.name?str(v.name):'',type:pos||'スタッフ',start:hhmm(v.start),end:hhmm(v.end),note:pos?'':'役職が読めなかったため「スタッフ」にしました'}})},
+  table:r=>({head:['名前','役職','勤務時間','メモ'],rows:r.map(x=>[x.name||'（なし）',x.type,x.start&&x.end?x.start+'〜'+x.end:'標準勤務',x.note])}),
+  apply(r){
+   let n=0;for(const x of r){if(x.name&&data.basic.staff.some(s=>s.name&&s.name===x.name))continue;
+    const def=x.start&&x.end?hm(x.start)+'-'+hm(x.end):(x.type==='スタッフ'?data.basic.staffDefault:data.basic.employeeDefault)||'';
+    data.basic.staff.push({id:uid(),type:x.type,code:nextCode(),name:x.name,defaultShift:def});n++}
+   return n+'人を追加しました（記号は自動で付きます）'}},
+ {id:'map',num:2,where:'basic',title:'白紙の動線図',lead:'厨房の設備（釜・シンク・冷蔵庫など）を登録します',
+  paper:'線を引いていない、設備だけの厨房図（動線図の白紙）',
+  tip:'図面の写真はこの後「厨房図面を登録」からも登録してください（動線図の背景になります）。',
+  opts:[],
+  prompt:()=>`添付した厨房図の画像から、設備や部屋の名前と位置を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}座標は図面の左上を(0,0)、右下を(900,520)として、設備の中心の位置を指定する。areaは汚染区域なら「汚染」、非汚染区域なら「非汚染」、不明なら「その他」。形式：\n{"equipment":[{"name":"回転釜","area":"非汚染","x":600,"y":120}]}`,
+  review(j){
+   const a=Array.isArray(j?.equipment)?j.equipment:null;if(!a||!a.length)throw Error('「equipment」の一覧が見つかりません');
+   return a.slice(0,80).map(v=>({name:str(v.name),area:['汚染','非汚染','その他'].includes(v.area)?v.area:'その他',x:Math.max(0,Math.min(900,Number(v.x)||450)),y:Math.max(0,Math.min(520,Number(v.y)||260))})).filter(v=>v.name)},
+  table:r=>({head:['設備名','区域','位置（横,縦）','すでに登録'],rows:r.map(x=>[x.name,x.area,Math.round(x.x)+','+Math.round(x.y),findZone(x.name)?'あり（追加しません）':'なし'])}),
+  apply(r){let n=0;for(const x of r){if(data.basic.zones.some(z=>z.name===x.name))continue;data.basic.zones.push({id:uid(),name:x.name,area:x.area,x:Math.round(x.x),y:Math.round(x.y)});n++}return n+'件の設備を追加しました'}},
+ {id:'routes',num:3,where:'basic',title:'線を引いた動線図',lead:'いつもの流れを登録します（牛乳など毎日同じものは「固定」）',
+  paper:'実線・破線や矢印が書き込まれた作業動線図',
+  tip:'矢印の向きがはっきり写るようにしてください。実線は調理前、破線は調理後として読み取ります。',
+  opts:[{id:'addmissing',label:'図面にない設備は、仮の位置で新しく追加する',on:false}],
+  prompt:()=>`添付した作業動線図（線や矢印が書き込まれたもの）から、食材・献立ごとの流れを読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}pathは出発から到着の順に設備名を並べる（矢印の向きを守る）。実線はstageを「調理前」、破線は「調理後」とする。牛乳・ごはんなど毎日ほぼ同じ流れのものはfixedをtrueにする。食品の流れと作業者の動きを混同しない。形式：\n{"flows":[{"dish":"献立名","food":"食材名","stage":"調理前","path":["検収台","冷蔵庫","回転釜"],"fixed":false}]}`,
+  review(j,o){
+   const a=Array.isArray(j?.flows)?j.flows:null;if(!a||!a.length)throw Error('「flows」の一覧が見つかりません');
+   return a.slice(0,60).map(v=>{const path=(Array.isArray(v.path)?v.path:[]).map(str).filter(Boolean);
+    const food=str(v.food)||str(v.dish);if(path.length<2||!food)return null;
+    return {dish:str(v.dish)||food,food,stage:v.stage==='調理後'?'調理後':'調理前',path,fixed:typeof v.fixed==='boolean'?v.fixed:FIXED_RE.test(food+(v.dish||''))}}).filter(Boolean)},
+  table:r=>({head:['食材・献立','流れ（矢印の順）','段階','毎日同じ（固定）'],rows:r.map((x,i)=>[x.food,x.path.map(n=>findZone(n)?n:n+'（未登録）').join(' → '),x.stage,`<label class="chk614"><input type="checkbox" data-fix="${i}" ${x.fixed?'checked':''}> 固定</label>`]),raw:[3]}),
+  apply(r,o){
+   const miss=new Set();let cnt=0,fx=0;
+   const palette=['#d95151','#4a86e8','#5ab56b','#e8a93c','#ab76dc','#3db5b5'];let ci=0;
+   const idFor=name=>{let z=findZone(name);if(z)return z.id;
+    if(o.addmissing){const k=data.basic.zones.length;z={id:uid(),name,area:'その他',x:80+(k%8)*100,y:60+Math.floor(k/8)*90};data.basic.zones.push(z);return z.id}
+    miss.add(name);return null};
+   for(const f of r){
+    const ids=f.path.map(idFor);const ok=ids.filter(Boolean);if(ok.length<2)continue;
+    let dish=data.daily.dishes.find(d=>d.name===f.dish);
+    if(!dish){dish={id:uid(),name:f.dish,ingredients:'',method:'',zoneType:'未確認'};data.daily.dishes=data.daily.dishes.filter(d=>d.name.trim()||d.ingredients);data.daily.dishes.push(dish)}
+    const color=palette[ci++%palette.length];
+    for(let i=0;i<ok.length-1;i++){data.daily.routes.push({id:uid(),dishId:dish.id,food:f.food,color,fromId:ok[i],toId:ok[i+1],stage:f.stage,via:''});cnt++}
+    if(f.fixed){fixedList().push({food:f.food,dish:f.dish,stage:f.stage,path:ok,color});fx++}
+   }
+   return cnt+'本の動線を入れました'+(fx?'（うち固定の流れ '+fx+'件）':'')+(miss.size?'。図面にない設備は飛ばしました：'+[...miss].join('、'):'')}},
+ {id:'process',num:4,where:'basic',title:'いまの作業工程表',lead:'作業の名前・時間・担当を登録します',
+  paper:'いま使っている作業工程表',
+  tip:'時間の目盛りと、作業の枠が写るようにしてください。',
+  opts:[],
+  prompt:()=>`添付した作業工程表の画像から、作業の一覧を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}担当者は記号（A,B,Cなど）だけを使い、氏名は出力しない。時刻は24時間表記のHH:MM。areaは汚染区域の作業なら「汚染」、非汚染区域なら「非汚染」、不明なら「その他」。形式：\n{"tasks":[{"start":"07:30","end":"08:25","who":"A","task":"野菜下処理・洗浄","dish":"献立名またはnull","area":"汚染"}]}`,
+  review(j){
+   const a=Array.isArray(j?.tasks)?j.tasks:null;if(!a||!a.length)throw Error('「tasks」の一覧が見つかりません');
+   return a.slice(0,200).map(v=>({start:hhmm(v.start),end:hhmm(v.end),who:str(v.who).toUpperCase(),task:str(v.task),dish:str(v.dish),area:['汚染','非汚染','その他'].includes(v.area)?v.area:'その他'})).filter(v=>v.task)},
+  table:r=>({head:['時間','担当','作業','区域'],rows:r.map(x=>[(x.start||'?')+'〜'+(x.end||'?'),x.who||'未定',x.task,x.area])}),
+  apply(r){
+   data.basic.processTemplate614=r.map(x=>({...x}));
+   const n=loadTemplate();return n+'件の作業を今日の工程表に入れました（「いつもの工程を入れる」でいつでも呼べます）'}},
+ {id:'classes',num:5,where:'basic',title:'食数表',lead:'クラスと人数を登録します',
+  paper:'クラス別の食数表（学年・組・人数）',
+  tip:'児童の名前が写っていないものを使ってください。',
+  opts:[],
+  prompt:()=>`添付した食数表の画像から、クラスごとの人数を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}nameは「1-1」「2-2」のように学年-組で表す。職員・給食室などの行があれば、そのままnameにする。形式：\n{"classes":[{"name":"1-1","count":30}]}`,
+  review(j){
+   const a=Array.isArray(j?.classes)?j.classes:null;if(!a||!a.length)throw Error('「classes」の一覧が見つかりません');
+   return a.slice(0,120).map(v=>({name:str(v.name).normalize('NFKC'),count:Number.isInteger(v.count)&&v.count>=0&&v.count<=2000?v.count:null})).filter(v=>v.name)},
+  table:r=>({head:['クラス','人数','メモ'],rows:r.map(x=>[x.name,x.count===null?'?':x.count,x.count===null?'人数が読めません。登録後に直してください':(data.basic.classes.some(c=>c.name===x.name)?'登録済み→人数を更新':'')])}),
+  apply(r){
+   const sc=schoolRows()[0];if(!sc)throw Error('先に学校・施設を登録してください');
+   let add=0,upd=0;
+   for(const x of r){const ex=data.basic.classes.find(c=>c.schoolId===sc.id&&c.name===x.name);
+    if(ex){if(x.count!==null){ex.count=x.count;upd++}}else{data.basic.classes.push({id:uid(),schoolId:sc.id,name:x.name,count:x.count??0,factor:1});add++}}
+   return '追加 '+add+'件、更新 '+upd+'件'}},
+ {id:'portion',num:6,where:'basic',title:'いまの配缶表',lead:'学年ごとの配缶係数を登録します',
+  paper:'いま使っている配缶表（係数が書いてある部分）',
+  tip:'「①0.8 ②0.9 …」のような係数の欄が写っていればOKです。',
+  opts:[],
+  prompt:()=>`添付した配缶表の画像から、学年ごとの配缶係数を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}groupは「1年」〜「6年」「職員」「給食室」のいずれか。係数が書かれていない項目はnullにする。形式：\n{"factors":[{"group":"1年","factor":0.8}]}`,
+  review(j){
+   const a=Array.isArray(j?.factors)?j.factors:null;if(!a||!a.length)throw Error('「factors」の一覧が見つかりません');
+   const m={};for(const v of a){let g=str(v.group).normalize('NFKC').replace(/\s/g,'');if(/^[1-6]$/.test(g))g+='年';const f=Number(v.factor);if(g&&Number.isFinite(f)&&f>0&&f<5)m[g]=f}
+   const avg=(...g)=>{const v=g.map(k=>m[k]).filter(x=>x!==undefined);return v.length?{v:Math.round(v.reduce((s,x)=>s+x,0)/v.length*100)/100,diff:new Set(v).size>1}:null};
+   const rows=[['低学年',avg('1年','2年')],['中学年',avg('3年','4年')],['高学年',avg('5年','6年')],['職員',avg('職員')],['給食室',avg('給食室')]].filter(x=>x[1]);
+   if(!rows.length)throw Error('係数が読み取れませんでした');
+   return rows.map(([g,o])=>({group:g,factor:o.v,diff:o.diff}))},
+  table:r=>({head:['区分','係数','メモ'],rows:r.map(x=>[x.group,x.factor,x.diff?'学年で係数が違うため平均にしました（アプリは低・中・高の3区分）':''])}),
+  apply(r){
+   const sc=schoolRows()[0];if(!sc)throw Error('先に学校・施設を登録してください');
+   data.basic.groupFactors63=data.basic.groupFactors63||{};const g=data.basic.groupFactors63[sc.id]=data.basic.groupFactors63[sc.id]||{};
+   for(const x of r)g[x.group]=x.factor;return r.length+'区分の係数を登録しました'}},
+ {id:'menu',num:0,where:'daily',title:'献立表',lead:'今日の献立と食材を登録します',
+  paper:'献立表（献立名・食材・調理方法が見える部分）',
+  tip:'今日の分だけが写るように撮影してください。',
+  opts:[],
+  prompt:()=>`添付した献立表の画像から、今日の献立を読み取り、次のJSON形式だけで返してください。前置き・説明・コードブロックは不要です。${NG}ingredientsは食材を「、」で区切る。methodは「煮る」「炒める」「揚げる」「和える」など調理方法。形式：\n{"items":[{"name":"献立名","ingredients":"食材1、食材2","method":"調理方法"}]}`,
+  review(j){
+   const a=Array.isArray(j?.items)?j.items:(Array.isArray(j)?j:null);if(!a||!a.length)throw Error('「items」の一覧が見つかりません');
+   return a.slice(0,30).map(v=>({name:str(v.name),ingredients:str(v.ingredients),method:str(v.method)})).filter(v=>v.name)},
+  table:r=>({head:['献立名','食材','調理方法'],rows:r.map(x=>[x.name,x.ingredients||'（なし）',x.method||'（なし）'])}),
+  apply(r){
+   data.daily.dishes=data.daily.dishes.filter(d=>d.name.trim()||d.ingredients.trim());
+   for(const x of r)data.daily.dishes.push({id:uid(),name:x.name,ingredients:x.ingredients,method:x.method,zoneType:'未確認'});
+   if(!data.daily.menuTitle)data.daily.menuTitle=r.map(x=>x.name).join('・').slice(0,80);
+   return r.length+'品を献立に入れました'}}
+];
+function loadTemplate(){
+ const T=Array.isArray(data.basic.processTemplate614)?data.basic.processTemplate614:[];let n=0;
+ for(const x of T){
+  const st=data.basic.staff.find(s=>s.code===x.who)||data.basic.staff[0];
+  let dish=x.dish?data.daily.dishes.find(d=>d.name===x.dish):null;
+  data.daily.processes.push({id:uid(),start:x.start,end:x.end,staffId:st?.id||'',task:x.task,dishId:dish?.id||'',area:x.area});n++}
+ return n;
+}
+
+/* ---- 画面（全画面シート） ---- */
+let cur=null,pending=null;
+function buildOverlay(){
+ if(Z('#scanOv614'))return;
+ const ov=document.createElement('div');ov.id='scanOv614';ov.className='no-print';ov.hidden=true;ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','紙からデータ化');
+ ov.innerHTML=`<div class="ovBar614"><button type="button" id="ovBack614" class="ghost" hidden>← 戻る</button><b id="ovTitle614">紙からデータ化</b><button type="button" id="ovClose614" class="ghost">閉じる</button></div>
+ <div class="ovBody614"><div id="ovList614"></div><div id="ovWork614" hidden></div></div>`;
+ document.body.append(ov);
+ Z('#ovClose614').onclick=closeOv;Z('#ovBack614').onclick=()=>showList();
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closeOv()});
+}
+function openOv(taskId,where){
+ buildOverlay();const ov=Z('#scanOv614');ov.hidden=false;document.body.classList.add('ovOpen614');
+ if(taskId){const t=TASKS.find(x=>x.id===taskId);if(t){showTask(t);return}}
+ showList(where);
+}
+function closeOv(){Z('#scanOv614').hidden=true;document.body.classList.remove('ovOpen614');cur=null;pending=null}
+function showList(where){
+ cur=null;pending=null;Z('#ovBack614').hidden=true;Z('#ovTitle614').textContent='紙からデータ化（AIスキャン）';
+ Z('#ovWork614').hidden=true;Z('#ovList614').hidden=false;
+ const tile=t=>`<button type="button" class="scanTile614" data-task="${t.id}"><span class="no614">${t.num||'毎日'}</span><span class="tx614"><b>${esc(t.title)}</b><small>${esc(t.lead)}</small></span><span class="go614">›</span></button>`;
+ Z('#ovList614').innerHTML=`<p class="intro614">いま使っている紙を写真やPDFにして、AI（ChatGPT・Gemini）に読み取らせると、手入力の手間が減ります。<br>このアプリから画像は送信されません。AIの答えは内容を確認してから登録します。</p>
+ <h3 class="h614">最初に1回：基本登録</h3><div class="scanTiles614">${TASKS.filter(t=>t.where==='basic').map(tile).join('')}</div>
+ <h3 class="h614">毎日</h3><div class="scanTiles614">${TASKS.filter(t=>t.where==='daily').map(tile).join('')}</div>
+ <p class="muted">※個人情報（児童・生徒・園児の氏名、アレルギー）は消してから使ってください。読み取り結果は完全ではありません。必ず確認してください。</p>`;
+ Z('#ovList614').onclick=e=>{const b=e.target.closest('[data-task]');if(b)showTask(TASKS.find(t=>t.id===b.dataset.task))};
+ Z('#ovList614').scrollTop=0;
+}
+function optsNow(t){const o={};for(const x of t.opts)o[x.id]=!!Z('#ovo614_'+x.id)?.checked;return o}
+function showTask(t){
+ cur=t;pending=null;Z('#ovBack614').hidden=false;Z('#ovTitle614').textContent=(t.num?t.num+'　':'')+t.title;
+ Z('#ovList614').hidden=true;const w=Z('#ovWork614');w.hidden=false;
+ w.innerHTML=`<p class="lead614">${esc(t.lead)}</p>
+ <ol class="steps614">
+  <li><b>1</b><div><strong>紙を撮影する</strong><small>${esc(t.paper)}。${esc(t.tip)}個人名は隠すか、消してください。</small></div></li>
+  <li><b>2</b><div><strong>指示文をコピーして、AIを開く</strong><small>AIの画面で指示文を貼り付け、撮影した画像（またはPDF）を添付して送信します。</small></div></li>
+  <li><b>3</b><div><strong>AIの答えをコピーして、ここに貼り付ける</strong><small>説明文がついていても大丈夫です。必要な部分を自動で取り出します。</small></div></li>
+  <li><b>4</b><div><strong>内容を確認して、登録する</strong><small>間違いがあれば、登録後に各画面で直せます。</small></div></li></ol>
+ ${t.opts.map(x=>`<label class="chk614 opt614"><input type="checkbox" id="ovo614_${x.id}" ${x.on?'checked':''}> ${esc(x.label)}</label>`).join('')}
+ <div class="btns614"><button type="button" id="ovCopy614" class="bigBtn">指示文をコピーしてChatGPTを開く</button><button type="button" id="ovGem614" class="ghost bigBtn2">指示文をコピーしてGeminiを開く</button></div>
+ <details class="prompt614"><summary>指示文を見る</summary><textarea id="ovPrompt614" readonly rows="7"></textarea></details>
+ <div class="btns614"><button type="button" id="ovPaste614" class="bigBtn alt">AIの答えを貼り付けて確認</button></div>
+ <label class="ans614">うまく貼り付けられないときは、ここに貼り付けてください<textarea id="ovAns614" rows="4" placeholder="AIの答えをここに貼り付け"></textarea></label>
+ <button type="button" id="ovCheck614" class="ghost">入力欄の内容を確認</button>
+ <div id="ovPrev614" aria-live="polite"></div>`;
+ const setPrompt=()=>{Z('#ovPrompt614').value=t.prompt(optsNow(t))};setPrompt();
+ w.querySelectorAll('.opt614 input').forEach(i=>i.onchange=setPrompt);
+ const copyOpen=async url=>{setPrompt();try{await navigator.clipboard.writeText(Z('#ovPrompt614').value);toast('指示文をコピーしました。AIに貼り付けてください')}catch(e){Z('#ovPrompt614').closest('details').open=true;Z('#ovPrompt614').select();toast('指示文を選択しました。コピーしてください')}window.open(url,'_blank','noopener,noreferrer')};
+ Z('#ovCopy614').onclick=()=>copyOpen('https://chatgpt.com/');Z('#ovGem614').onclick=()=>copyOpen('https://gemini.google.com/');
+ Z('#ovPaste614').onclick=async()=>{try{const tx=await navigator.clipboard.readText();if(!tx.trim())throw Error('empty');Z('#ovAns614').value=tx;check();toast('貼り付けました')}catch(e){Z('#ovAns614').focus();toast('下の入力欄に貼り付けて、「入力欄の内容を確認」を押してください')}};
+ Z('#ovCheck614').onclick=check;
+ window.scrollTo(0,0);Z('.ovBody614').scrollTop=0;
+}
+function check(){
+ const t=cur,box=Z('#ovPrev614');if(!t)return;pending=null;
+ try{
+  const raw=extractJson(Z('#ovAns614').value);let j;
+  try{j=JSON.parse(raw)}catch(e){throw Error('AIの答えを読み取れませんでした。AIの答えを全部コピーして貼り付け直してください（{ } で囲まれた部分が必要です）')}
+  const o=optsNow(t),rows=t.review(j,o),tb=t.table(rows);
+  pending={t,rows,o};
+  const cell=(c,i)=>tb.raw&&tb.raw.includes(i)?c:esc(c);
+  box.innerHTML=`<h3 class="h614">読み取り結果（${rows.length}件）</h3><div class="tableWrap"><table class="prev614"><thead><tr>${tb.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r=>`<tr>${r.map((c,i)=>`<td>${cell(c,i)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+  <p class="muted">内容が合っていれば登録します。違う場合はAIに「ここを直して」と伝えて、もう一度貼り付けてください。</p>
+  <button type="button" id="ovApply614" class="bigBtn">この内容で登録する</button>`;
+  box.querySelectorAll('[data-fix]').forEach(c=>c.onchange=()=>{rows[+c.dataset.fix].fixed=c.checked});
+  Z('#ovApply614').onclick=apply;
+  box.scrollIntoView({behavior:'smooth',block:'start'});
+ }catch(e){box.innerHTML=`<div class="err614" role="alert">${esc(e.message)}</div>`}
+}
+function apply(){
+ if(!pending)return;const {t,rows,o}=pending;
+ try{let msg='';commit614(()=>{msg=t.apply(rows,o)});
+  Z('#ovPrev614').innerHTML=`<div class="ok614" role="status"><b>登録しました</b><br>${esc(msg)}</div><div class="btns614"><button type="button" id="ovMore614" class="ghost">ほかの紙も読み取る</button><button type="button" id="ovDone614">閉じる</button></div>`;
+  Z('#ovMore614').onclick=()=>showList();Z('#ovDone614').onclick=closeOv;pending=null;toast(msg)}
+ catch(e){Z('#ovPrev614').insertAdjacentHTML('afterbegin',`<div class="err614" role="alert">登録できませんでした：${esc(e.message)}</div>`)}
+}
+
+/* ---- 入口ボタン ---- */
+safe('scan-entry',()=>{
+ const mk=(label,cls,fn)=>{const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.onclick=fn;return b};
+ // 基本登録の先頭
+ const bp=Z('#basicScreen .privacy68');
+ if(bp&&!Z('#scanEntryBasic614')){const c=document.createElement('div');c.id='scanEntryBasic614';c.className='entry614 no-print';c.innerHTML='<div><b>紙からデータ化（AIスキャン）</b><small>いま使っているシフト表・動線図・工程表・食数表・配缶表を、写真から登録できます</small></div>';c.append(mk('紙から登録する','bigBtn',()=>openOv(null,'basic')));bp.after(c)}
+ // 毎日登録の先頭
+ const dh=Z('#dailyScreen .stepNav58');
+ if(dh&&!Z('#scanEntryDaily614')){const c=document.createElement('div');c.id='scanEntryDaily614';c.className='entry614 no-print';c.innerHTML='<div><b>献立表を写真から入れる</b><small>献立表を撮影して、AIに読み取らせます</small></div>';c.append(mk('献立表をスキャン','bigBtn',()=>openOv('menu')));dh.before(c)}
+ // ホームの補助リンク
+ const lk=Z('#desk68 .links68');
+ if(lk&&!Z('#scanLink614')){const b=mk('紙からデータ化','',()=>openOv(null,'basic'));b.id='scanLink614';lk.prepend(b)}
+ // ヘッダー
+ const ht=Z('.headerTools68');
+ if(ht&&!Z('#scanHead614')){const b=mk('紙から登録','ghost no-print',()=>openOv(null,'basic'));b.id='scanHead614';ht.prepend(b)}
+});
+
+/* ---- 工程表のテンプレ読み込みボタン ---- */
+safe('tpl-btn',()=>{
+ const ap=Z('#addProcess');if(!ap||Z('#tpl614'))return;
+ const b=document.createElement('button');b.type='button';b.id='tpl614';b.className='ghost';b.textContent='いつもの工程を入れる';
+ b.onclick=()=>{if(!(data.basic.processTemplate614||[]).length){toast('基本登録の「紙からデータ化」→「4 いまの作業工程表」で登録できます');return}commit614(()=>{const n=loadTemplate();toast(n+'件を入れました')})};
+ ap.before(b);b.after(document.createTextNode(' '));
+});
+
+/* ---- デザイン ---- */
+safe('css614',()=>{
+ const st=document.createElement('style');st.id='design614';
+ st.textContent=`
+body.ovOpen614{overflow:hidden}
+#scanOv614{position:fixed;inset:0;z-index:200;background:#f5f8fa;display:flex;flex-direction:column}
+#scanOv614[hidden]{display:none}
+.ovBar614{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line)}
+.ovBar614 b{font-size:17px;text-align:center;flex:1}
+.ovBar614 button{min-height:44px;padding:8px 14px}
+.ovBody614{flex:1;overflow:auto;padding:14px;max-width:760px;width:100%;margin:0 auto}
+.intro614{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 6px;line-height:1.7}
+.h614{font-size:16px;margin:18px 2px 8px;color:var(--ink)}
+.scanTiles614{display:grid;gap:8px}
+.scanTile614{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:68px;box-shadow:none;width:100%}
+.scanTile614 .no614{flex:none;display:grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border-radius:17px;background:var(--blue);color:#fff;font-weight:700}
+.scanTile614 .tx614{display:flex;flex-direction:column;gap:2px;flex:1}
+.scanTile614 .tx614 b{font-size:16px}.scanTile614 .tx614 small{color:var(--sub);font-weight:400;font-size:13px;line-height:1.4}
+.scanTile614 .go614{font-size:24px;color:#9bb3c3}
+.lead614{font-size:17px;font-weight:700;margin:4px 0 10px}
+.steps614{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.steps614 li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+.steps614 b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:14px}
+.steps614 div{display:flex;flex-direction:column;gap:2px}.steps614 small{color:var(--sub);font-size:13px;line-height:1.5}
+.btns614{display:grid;gap:8px;margin:10px 0}
+.bigBtn2{min-height:50px}
+.opt614{margin:6px 0;font-weight:400;color:var(--ink);display:flex;gap:8px;align-items:flex-start}
+.opt614 input,.chk614 input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px}
+.chk614{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--ink)}
+.prompt614{margin:4px 0}.prompt614 summary{cursor:pointer;color:var(--blue);font-weight:700;padding:6px 0}.prompt614 textarea{font-size:13px}
+.ans614{margin:10px 0 6px;display:block}
+.prev614{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+.prev614 th,.prev614 td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.prev614 th{background:#eaf3f8;white-space:nowrap}
+.ok614{background:#eaf7ef;border:1px solid #b8dcc5;border-radius:12px;padding:12px;line-height:1.6;margin-top:10px}
+.err614{background:#fff0ec;border:1px solid #efc2b6;color:#8a2a15;border-radius:12px;padding:12px;line-height:1.6;margin-top:10px}
+.entry614{display:flex;gap:12px;align-items:center;justify-content:space-between;background:linear-gradient(180deg,#f3f9fd,#fff);border:2px solid #cfe2ee;border-radius:14px;padding:12px 14px;margin:10px 0}
+.entry614 div{display:flex;flex-direction:column;gap:2px}.entry614 small{color:var(--sub);line-height:1.4}
+.entry614 .bigBtn{width:auto;min-width:170px;flex:none}
+.kettle614{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.kettle614 h4{margin:0 0 6px;font-size:16px}
+.kHead{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:8px 0}.kHead select{width:auto;min-width:90px}
+.kRow614{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+.kNo614{flex:none;display:grid;place-items:center;width:44px;height:44px;border:2.5px solid #24292e;border-radius:50%;font-size:22px;font-weight:700;background:#fff}
+.kBody614{flex:1;min-width:0}.chips614{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip614{min-height:36px;padding:4px 10px;font-size:13px;background:#e6eef4;color:var(--ink);border-radius:999px;box-shadow:none}
+.chip614.clr{background:#fff;border:1px solid #d9b5ad;color:#8a2a15}
+.fRow614{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#f3f9fd;border-radius:10px;padding:8px 10px;margin:6px 0}
+.fRow614 span{flex:1;min-width:160px}.fRow614 small{color:var(--sub)}
+@media(max-width:760px){.entry614{flex-direction:column;align-items:stretch}.entry614 .bigBtn{width:100%}#scanHead614{display:none}}
+@media print{#scanOv614,.entry614{display:none!important}}
+`;
+ document.head.append(st);
+});
+safe('ver614',()=>{document.querySelectorAll('.foot68,.headrow small').forEach(e=>{e.textContent=e.textContent.replace('6.13','6.14')})});
+})();
 
 })();
 
