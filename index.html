@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>みんなで作ろう学校給食フロー Ver.6.10</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>みんなで作ろう学校給食フロー Ver.6.12</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
 <style>
 :root{--bg:#f3f7fa;--card:#ffffff;--line:#d7e2ea;--ink:#234155;--sub:#5d7283;--blue:#2a6b95;--green:#4a8f73;--yellow:#e9b84c;--pink:#ec96b5;--orange:#e48c41;--soft:#e9f3fa;--shadow:0 10px 24px rgba(35,65,85,.08)}
 *{box-sizing:border-box}
@@ -380,7 +380,7 @@ body #rosterTable th .rosterDate small{font-size:12px;white-space:nowrap}
 @media print{body #print69 svg{border:0!important;box-shadow:none!important;border-radius:0!important}#print69 svg text{letter-spacing:normal!important;line-height:1}}
 </style></head>
 <body>
-<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.10 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
+<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.12 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
 <div class="wrap">
 <nav class="nav no-print" aria-label="メニュー"><button class="active" data-screen="homeScreen">ホーム</button><button data-screen="basicScreen">基本登録</button><button data-screen="dailyScreen">毎日登録</button><button data-screen="outputScreen">PDF印刷</button></nav>
 <section id="homeScreen" class="screen active">
@@ -407,14 +407,14 @@ body #rosterTable th .rosterDate small{font-size:12px;white-space:nowrap}
 <section class="sheet" id="sheetRoute"><h3>作業動線図</h3><div class="kv" id="routeKv"></div><div class="grid2"><div><svg id="routeCanvasPrint" class="routeCanvas" viewBox="0 0 900 520" aria-label="作業動線図印刷"></svg><div class="legend" id="routeLegendPrint"></div></div><div><div class="tableWrap"><table id="routeSheetTable"><thead><tr><th>献立</th><th>食材名</th><th>色</th><th>出発</th><th>到着</th></tr></thead><tbody></tbody></table></div><div class="subcard" style="margin-top:10px"><h4>基本登録の確認</h4><p id="basicSummary" class="muted"></p><img id="kitchenPreviewPrint" class="mapPreview" alt="厨房図面印刷用"></div></div></div></section><section class="sheet" id="sheetPortion"><h3>配缶表</h3><div class="kv" id="portionKv"></div><div id="portionPrint"></div></section></div></div></section>
 <section id="guideScreen" class="screen"><div class="card guidePage"><h2>使い方・注意事項</h2><p>初回はサンプルで開きます。ホームで帳票を選ぶと編集できます。画面右上の「サンプル」から通常の登録に切り替え、基本登録で施設と担当記号を設定します。見本と通常の記録は別々に保存します。<br>ブラウザのデータを消すと保存内容も消えます。別端末に移すときは「データ保存」でJSONを保存し、同じモードで復元します。</p><div class="notice"><strong>大切な注意事項</strong><p>工程表・動線図は仮案であり、衛生上の安全性を自動保証するものではありません。自治体・学校・会社の指定様式とマニュアルを優先し、実際の献立、食数、厨房設備、担当者、時間、衛生管理点を現場責任者が確認・修正してください。</p><p>体験データは実務使用不可です。予定時刻や温度確認のスタンプは実施記録ではありません。実際の測定値・実施時刻は指定の記録簿に記録してください。</p></div><h3>紙の帳票へ書き写す順番</h3><ol class="guideSteps"><li><b>基本情報を合わせる</b>施設名・実施日・献立・食数・担当者を確認します。親子校は学校別の人数と提供時刻も確認します。</li><li><b>見本から下書きを作る</b>各帳票を入力し、確認画面で内容を見ます。誤りは修正画面に戻って直します。</li><li><b>施設指定の用紙に書き写す</b>下記の順番で転記します。指定用紙の項目や色分けが異なる場合は指定様式に合わせます。</li><li><b>責任者と確認する</b>転記漏れや数字の誤り、衛生管理点、食品動線の交差を確認します。必要に応じてExcel出力、PDF保存、印刷を利用します。</li></ol><div class="guideCards"><article><h3>① 勤務シフト表</h3><p>締め日・対象期間 → 担当記号 → 勤務区分 → 開始・終了・休憩 → 実働・日別人数。未設定は出勤とみなさず確認します。</p><button class="ghost" data-guide-sheet="sheetShift">日別シフト表を見る</button><button class="ghost" id="guideRoster">月間・週間シフトへ</button></article><article><h3>② 作業工程表</h3><p>献立・担当者 → 時間軸 → 作業と矢印 → 汚染／非汚染の区分 → 手洗い・交換・温度確認などの衛生管理点。時間と担当の重複を確認します。</p><button class="ghost" data-guide-sheet="sheetProcess">工程表を見る</button></article><article><h3>③ 作業動線図</h3><p>施設指定の厨房平面図 → 食材と献立の凡例 → 食品の経路と矢印 → 配膳先。共通食材も献立別に区別し、交差する場合は時間差と対策を確認します。人の移動を示す図とは別です。</p><button class="ghost" data-guide-sheet="sheetRoute">動線図を見る</button></article><article><h3>④ 配缶表</h3><p>学校・学年・クラス → 人数・係数 → 献立別の配缶量と単位 → 学校別合計・予備・残量。調理後の実測総量、丸め、合計を確認します。</p><button class="ghost" data-guide-sheet="sheetPortion">配缶表を見る</button></article></div><h3>株式会社藤江 独自の人の動きを示す工程表</h3><p>食品の作業動線図とは別の帳票です。社内指定様式の確認後に追加予定です。現時点では未実装のため、既存の社内様式を使用してください。</p><h3>公式マニュアル・参考様式</h3><div class="guideLinks"><a href="https://www.mext.go.jp/a_menu/sports/syokuiku/1321861.htm" target="_blank" rel="noopener noreferrer">文部科学省｜学校給食調理従事者研修マニュアル</a><a href="https://www.mext.go.jp/a_menu/sports/syokuiku/1306690.htm" target="_blank" rel="noopener noreferrer">文部科学省｜調理場における衛生管理＆調理技術マニュアル</a><a href="https://www.pref.gunma.jp/site/kyouiku/5226.html" target="_blank" rel="noopener noreferrer">群馬県｜学校給食運営管理の手引き（工程表・動線図のExcel例）</a></div><h3>データ・AIの取り扱い</h3><p>アレルギー個別対応は別管理です。児童・生徒の氏名、健康情報等を入力せず、AIへの資料添付時も個人情報・社外秘情報を除去してください。AIの読み取り結果は原資料と照合してください。データは端末内に保存されるため、定期的にJSONバックアップを保存してください。</p><button id="guideBack" class="alt">ホームへ戻る</button></div></section></div><div class="toast" id="toast"></div>
 <script>
-/* Muse review patch (Ver.6.10): carry over data saved by Ver.6.0.x.
-   Ver.6.10 reads storage key 'kyushoku_flow_68'; previous versions used
+/* Muse review patch (Ver.6.12): carry over data saved by Ver.6.0.x.
+   Current versions read storage key 'kyushoku_flow_68'; Ver.6.0.x used
    'kyushoku_flow_v4' (named archives: 'kyushoku_archive60:').
    Copy once, only when the new key is absent; never overwrite new data. */
 try{
   if(!localStorage.getItem('kyushoku_flow_68')){
-    var prev610=localStorage.getItem('kyushoku_flow_v4')||localStorage.getItem('kyushoku_flow_v3');
-    if(prev610)localStorage.setItem('kyushoku_flow_68',prev610);
+    var prev612=localStorage.getItem('kyushoku_flow_v4')||localStorage.getItem('kyushoku_flow_v3');
+    if(prev612)localStorage.setItem('kyushoku_flow_68',prev612);
   }
   Object.keys(localStorage).filter(function(k){return k.indexOf('kyushoku_archive60:')===0}).forEach(function(k){
     var nk='kyushoku_archive68:'+k.slice('kyushoku_archive60:'.length);
@@ -431,11 +431,12 @@ const xml69=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':
 const line69=(x,y,x2,y2,w=1.4)=>'<path d="M'+x+' '+y+'L'+x2+' '+y2+'" stroke="#272c33" stroke-width="'+w+'"/>';
 const box69=(x,y,w,h,c='#fff',edge='none',sw=1)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" stroke="'+edge+'" stroke-width="'+sw+'"/>';
 const frame69=f=>Object.entries(f.paths).map(([k,d])=>'<path d="'+d+'" stroke="'+(k==='1'?'#747b81':'#15191d')+'" stroke-width="'+[0,.85,1.35,2.2,3.3,3.6][k]+'" fill="none" '+(k==='1'?'stroke-dasharray="2 3"':'')+'/>').join('');
+let excelCapture612=false;
 function text69(x,y,w,h,t,n=20,weight=560,c='#14171c'){
  if(t===undefined||t===null||t===''||w<1||h<1)return '';
  let a=String(t).split('\n'),len=Math.max(...a.map(s=>[...s].reduce((v,ch)=>v+(ch.charCodeAt(0)<128?.57:1),0)),1);
  n=Math.max(1,Math.min(n,(h-1)/(a.length*1.07),Math.max(0,w-5)/len*.946));
- return a.map((s,i)=>'<text x="'+(x+w/2)+'" y="'+(y+h/2+(i-(a.length-1)/2)*n*1.07+n*.36)+'" text-anchor="middle" font-size="'+n.toFixed(2)+'" font-weight="'+weight+'" fill="'+c+'" '+(len*n>w-4&&a.length===1?'textLength="'+(w-4)+'" lengthAdjust="spacingAndGlyphs"':'')+'>'+xml69(s)+'</text>').join('')
+ return excelText612(x,y,w,h,t,n,weight,c,a.map((s,i)=>'<text x="'+(x+w/2)+'" y="'+(y+h/2+(i-(a.length-1)/2)*n*1.07+n*.36)+'" text-anchor="middle" font-size="'+n.toFixed(2)+'" font-weight="'+weight+'" fill="'+c+'" '+(len*n>w-4&&a.length===1?'textLength="'+(w-4)+'" lengthAdjust="spacingAndGlyphs"':'')+'>'+xml69(s)+'</text>').join(''))
 }
 const chunks69=(arr,n)=>Array.from({length:Math.max(1,Math.ceil(arr.length/n))},(_,i)=>arr.slice(i*n,i*n+n));
 function form69(key,blank,scale=1){
@@ -503,7 +504,7 @@ function shifts69(blank,big,dates){
   const totalStaff=ps.filter(iEmployee65).length;
   const n=Math.max(6,group.length),w=(x[8]-x[2])/n;
   const txt=(x,y,ww,hh,t,s=19,k=570,c)=>h+=text69(x,y,ww,hh,t,s*big,k,c);
-  const cell=(a,b,c,e,t,s,k,fill='#fff')=>{h+=box69(a,b,c-a,e-b,fill,'#222',1.1);txt(a,b,c-a,e-b,t,s,k)};
+  const cell=(a,b,c,e,t,s,k,fill='#fff')=>{h+=box69(a,b,c-a,e-b,fill,'#222',1.1);if(excelCapture612&&(t===undefined||t===null||t===''))h+=excelText612(a,b,c-a,e-b,'',s||19,k||560,'#14171c','');else txt(a,b,c-a,e-b,t,s,k)};
   for(const [j,days] of halves.entries()){
    const Y=y.slice(j?23:0),num=dates.length<28?(j?16:15):Math.max(15,days.length);if(!days.length&&dates.length<=7)continue;
    for(let k=1;k<=num;k++)Y[7+k]=Y[7]+k*blockHeight[j]/num;
@@ -1384,41 +1385,141 @@ async function png610(str,width){
   canvas.width=1;return new Uint8Array(await bin.arrayBuffer())
  }finally{URL.revokeObjectURL(src)}
 }
-async function makeXlsx(ids=Object.keys(names69),range=null){
- if(ids.includes('sheetRoute')&&mapKind610()==='missing')throw Error('作業動線図の厨房図面を基本登録に追加してください。');
- const dates=range||rdates(...rperiod(rclosing(rparse(data.daily.date),rclose()),rclose()));
- const files={},ranges=[],names=[],links=[],ct=[],render=[];
- const aNS='http://schemas.openxmlformats.org/drawingml/2006/main',xNS='http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing';
- for(const [j,id] of ids.entries()){
-  const shift=id==='sheetShift',title=names69[id],i=j+1,n=shift?8:15,rows=shift?46:44;
-  const imgs=sheets69(id,false,$('#large59').checked?1.13:1,dates);
-  const blocks=xBlocks610(id,dates);
-  const last=rows*imgs.length;
-  names.push('<sheet name="'+title+'" sheetId="'+i+'" r:id="rId'+i+'"/>');links.push(['rId'+i,'worksheet','worksheets/sheet'+i+'.xml']);
-  ct.push('<Override PartName="/xl/worksheets/sheet'+i+'.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>','<Override PartName="/xl/drawings/drawing'+i+'.xml" ContentType="application/vnd.openxmlformats-officedocument.drawing+xml"/>');
-  ranges.push('<definedName name="_xlnm.Print_Area" localSheetId="'+j+'">\''+title+'\'!$A$1:$'+colName(n)+'$'+last+'</definedName>');
-  files['xl/worksheets/sheet'+i+'.xml']=bookSheet610(blocks,n,last,shift);
-  files['xl/worksheets/_rels/sheet'+i+'.xml.rels']=rels([['rId1','drawing','../drawings/drawing'+i+'.xml']]);
-  const pics=[],rs=[];
-  for(const [k,svg] of imgs.entries()){
-   const fn='form'+i+'_'+(k+1)+'.png',rid='rId'+(k+1);
-   render.push([fn,svg,shift?1800:2900]);rs.push([rid,'image','../media/'+fn]);
-   const loc=(tag,c,r)=>'<xdr:'+tag+'><xdr:col>'+c+'</xdr:col><xdr:colOff>0</xdr:colOff><xdr:row>'+r+'</xdr:row><xdr:rowOff>0</xdr:rowOff></xdr:'+tag+'>';
-   pics.push('<xdr:twoCellAnchor editAs="twoCell">'+loc('from',0,k*rows)+loc('to',n,(k+1)*rows)+'<xdr:pic><xdr:nvPicPr><xdr:cNvPr id="'+(k+1)+'" name="'+title+'"/><xdr:cNvPicPr/></xdr:nvPicPr><xdr:blipFill><a:blip r:embed="'+rid+'"/><a:stretch><a:fillRect/></a:stretch></xdr:blipFill><xdr:spPr><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></xdr:spPr></xdr:pic><xdr:clientData fPrintsWithSheet="1"/></xdr:twoCellAnchor>')
-  }
-  files['xl/drawings/_rels/drawing'+i+'.xml.rels']=rels(rs);
-  files['xl/drawings/drawing'+i+'.xml']=xmlHead+'<xdr:wsDr xmlns:xdr="'+xNS+'" xmlns:a="'+aNS+'" xmlns:r="'+REL+'">'+pics.join('')+'</xdr:wsDr>'
+// Ver.6.12: native editable Excel cells, derived from the same original-form SVG layout.
+// The kitchen map remains a graphic: arbitrary uploaded floor plans cannot be expressed as cells.
+function excelText612(x,y,w,h,t,n,weight,c,markup){
+ if(!excelCapture612)return markup;
+ return `<g data-xcell="${[x,y,w,h,n,weight].join(',')}" data-color="${xml69(c)}" data-value="${xml69(String(t).replace(/\n/g,'&#10;'))}">${markup}</g>`;
+}
+function excelStyles612(){
+ const fonts=[],fills=['none','gray125'],borders=[],xfs=[],maps=[new Map(),new Map(),new Map(),new Map()];
+ const intern=(a,m,k,v)=>{if(!m.has(k)){m.set(k,a.length);a.push(v)}return m.get(k)};
+ const color=c=>{let s=String(c||'').toLowerCase();if(s==='white')return 'FFFFFF';if(s==='black')return '000000';if(/^#[0-9a-f]{3}$/.test(s))return s.slice(1).split('').map(v=>v+v).join('').toUpperCase();return /^#[0-9a-f]{6}$/.test(s)?s.slice(1).toUpperCase():'14171C'};
+ function style(o={}){
+  let pt=Math.max(3,Math.min(30,Math.floor((o.pt||10)*.85*2)/2)),bold=!!o.bold,fg=color(o.fg||'#14171c');
+  let f=intern(fonts,maps[0],[pt,bold,fg].join('|'),`<font>${bold?'<b/>':''}<sz val="${pt}"/><color rgb="FF${fg}"/><name val="Yu Gothic"/><family val="2"/></font>`);
+  let bg=o.bg?color(o.bg):'FFFFFF',fi=bg==='FFFFFF'?0:intern(fills,maps[1],bg,`<fill><patternFill patternType="solid"><fgColor rgb="FF${bg}"/><bgColor indexed="64"/></patternFill></fill>`);
+  const bd=o.bd||[0,0,0,0];
+  let b=intern(borders,maps[2],bd.join(','),`<border>${['left','right','top','bottom'].map((k,i)=>bd[i]?`<${k} style="${['','hair','thin','medium'][bd[i]]}"><color rgb="FF${bd[i]===1?'A5ADB4':'252C33'}"/></${k}>`:`<${k}/>`).join('')}<diagonal/></border>`);
+  const fmt=o.decimals===1?164:o.decimals===2?2:o.decimals===3?165:0,wrap=String(o.value??'').includes('\n');
+  return intern(xfs,maps[3],[f,fi,b,fmt,wrap].join('|'),`<xf numFmtId="${fmt}" applyNumberFormat="1" fontId="${f}" fillId="${fi}" borderId="${b}" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="${wrap?1:0}" shrinkToFit="${wrap?0:1}"/></xf>`)
  }
- for(const [file,svg,w] of render)files['xl/media/'+file]=await png610(svg,w);
- files['[Content_Types].xml']=xmlHead+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'+ct.join('')+'</Types>';
- files['_rels/.rels']=rels([['rId1','officeDocument','xl/workbook.xml']]);
- files['xl/workbook.xml']=xmlHead+'<workbook xmlns="'+NS+'" xmlns:r="'+REL+'"><bookViews><workbookView/></bookViews><sheets>'+names.join('')+'</sheets><definedNames>'+ranges.join('')+'</definedNames></workbook>';
- files['xl/_rels/workbook.xml.rels']=rels([...links,['rId'+(ids.length+1),'styles','styles.xml']]);
- files['xl/styles.xml']=xstyles;
+ style();
+ function xml(){return xmlHead+`<styleSheet xmlns="${NS}"><numFmts count="2"><numFmt numFmtId="164" formatCode="0.0"/><numFmt numFmtId="165" formatCode="0.000"/></numFmts><fonts count="${fonts.length}">${fonts.join('')}</fonts><fills count="${fills.length}"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>${fills.slice(2).join('')}</fills><borders count="${borders.length}">${borders.join('')}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="${xfs.length}">${xfs.join('')}</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`}
+ return {style,xml};
+}
+function excelPaper612(id){const paper=id==='sheetShift'?'A4 portrait':($('#paperChoice')?.value||'forms');return paper==='forms'?'A3 landscape':paper}
+function excelGeometry612(paper){const land=paper.endsWith('landscape'),a3=paper.startsWith('A3'),m=$('#margin59')?.checked?15:7;let w=a3?297:210,h=a3?420:297;if(land)[w,h]=[h,w];return {w:(w-2*m-2)*96/25.4,h:(h-2*m-2)*96/25.4,land,a3,m:m/25.4}}
+function nativeForm612(svgString,geom,styles,id){
+ const root=new DOMParser().parseFromString(svgString,'image/svg+xml').documentElement;
+ if(root.localName!=='svg')throw Error('帳票の解析に失敗しました');
+ const [vx,vy,vw,vh]=root.getAttribute('viewBox').trim().split(/\s+/).map(Number);
+ const unit=5; // 5 physical pixels per Excel column, 3.75 pt per row.
+ const C=Math.floor(geom.w/unit),R=Math.floor(geom.h/unit);
+ const sc=Math.min(C*unit/vw,R*unit/vh),offX=(C*unit-vw*sc)/2,offY=(R*unit-vh*sc)/2;
+ const grid=new Map(),merges=[],labels=[],claimed=new Map(),overflow=[];
+ const get=(x,y)=>{const k=y*C+x;if(!grid.has(k))grid.set(k,{bd:[0,0,0,0]});return grid.get(k)};
+ const valid=(x,y)=>x>=0&&x<C&&y>=0&&y<R;
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const loc=(x,y)=>[(x-vx)*sc/unit+offX/unit,(y-vy)*sc/unit+offY/unit];
+ const round=(v,max)=>clamp(Math.round(v),0,max);
+ const edges=(m,x,y,w,h)=>{const a=loc(m.a*x+m.c*y+m.e,m.b*x+m.d*y+m.f),b=loc(m.a*(x+w)+m.c*(y+h)+m.e,m.b*(x+w)+m.d*(y+h)+m.f);let l=round(Math.min(a[0],b[0]),C),r=round(Math.max(a[0],b[0]),C),t=round(Math.min(a[1],b[1]),R),bt=round(Math.max(a[1],b[1]),R);if(r<=l){l=Math.min(l,C-1);r=l+1}if(bt<=t){t=Math.min(t,R-1);bt=t+1}return [l,t,r,bt]};
+ const gray=$('#gray59')?.checked;
+ function grayColor(v){if(!gray||!/^#[a-f0-9]{6}$/i.test(v||''))return v;let a=[1,3,5].map(i=>parseInt(v.slice(i,i+2),16));let h=Math.round(a[0]*.299+a[1]*.587+a[2]*.114).toString(16).padStart(2,'0');return '#'+h.repeat(3)}
+ function rect(m,x,y,w,h,fill,stroke,sw){
+  if(w<=0||h<=0)return;const [l,t,r,b]=edges(m,x,y,w,h);
+  const colored=fill&&fill!=='none'&&fill!=='transparent';const edge=stroke&&stroke!=='none';
+  if(colored)for(let yy=t;yy<b;yy++)for(let xx=l;xx<r;xx++){const q=get(xx,yy);q.bg=grayColor(fill);q.bd=[0,0,0,0]}
+  if(edge){const n=sw>=2.5?3:2;for(let yy=t;yy<b;yy++){get(l,yy).bd[0]=n;get(r-1,yy).bd[1]=n}for(let xx=l;xx<r;xx++){get(xx,t).bd[2]=n;get(xx,b-1).bd[3]=n}}
+ }
+ function line(m,x,y,u,v,width,dashed){
+  const a=loc(m.a*x+m.c*y+m.e,m.b*x+m.d*y+m.f),b=loc(m.a*u+m.c*v+m.e,m.b*u+m.d*v+m.f),k=dashed?1:width>=2.5?3:2;
+  if(Math.abs(a[0]-b[0])<.1){let col=round(a[0],C);for(let yy=round(Math.min(a[1],b[1]),R);yy<round(Math.max(a[1],b[1]),R);yy++){if(valid(col,yy))get(col,yy).bd[0]=k;if(valid(col-1,yy))get(col-1,yy).bd[1]=k}}
+  else if(Math.abs(a[1]-b[1])<.1){let row=round(a[1],R);for(let xx=round(Math.min(a[0],b[0]),C);xx<round(Math.max(a[0],b[0]),C);xx++){if(valid(xx,row))get(xx,row).bd[2]=k;if(valid(xx,row-1))get(xx,row-1).bd[3]=k}}
+ }
+ function visit(el,m){
+  if(el.hasAttribute('transform')){const tr=el.getAttribute('transform');for(const a of tr.matchAll(/(translate|scale)\(([^)]+)\)/g)){const v=a[2].trim().split(/[ ,]+/).map(Number);m=a[1]==='translate'?m.translate(v[0],v[1]||0):m.scale(v[0],v[1]??v[0])}}
+  const attr=k=>Number(el.getAttribute(k));
+  if(el.hasAttribute('data-xcell')){
+   const [x,y,w,h,n,b]=el.getAttribute('data-xcell').split(',').map(Number);
+   let value=el.getAttribute('data-value').replace(/&#10;/g,'\n');
+   labels.push({e:edges(m,x,y,w,h),value,pt:n*sc*Math.min(Math.abs(m.a),Math.abs(m.d))*.75,bold:b>=650,fg:grayColor(el.getAttribute('data-color'))});return
+  }
+  if(el.localName==='rect'){rect(m,attr('x'),attr('y'),attr('width'),attr('height'),el.getAttribute('fill'),el.getAttribute('stroke'),attr('stroke-width'))}
+  if(el.localName==='path'&&el.getAttribute('stroke')){
+   const d=el.getAttribute('d')||'';let x=0,y=0;for(const a of d.matchAll(/([MLHV])\s*([-\d.]+)(?:[ ,]+([-\d.]+))?/g)){let u=x,v=y;if(a[1]==='M'||a[1]==='L'){u=+a[2];v=+a[3]}else if(a[1]==='H')u=+a[2];else v=+a[2];if(a[1]!=='M')line(m,x,y,u,v,attr('stroke-width'),el.hasAttribute('stroke-dasharray'));x=u;y=v}
+  }
+  if(el.localName==='text'){ // compact hygiene stamp glyphs, generated directly as SVG text
+   const x=attr('x'),y=attr('y'),n=attr('font-size'),w=Math.max(n*1.2,2),h=Math.max(n*1.2,2);
+   labels.push({e:edges(m,x-w/2,y-n*.9,w,h),value:el.textContent,pt:n*sc*.75,bold:true,fg:grayColor(el.getAttribute('fill'))});return
+  }
+  for(const ch of el.children)visit(ch,m);
+ }
+ visit(root,new DOMMatrix());
+ // Reserve text boxes in reading order. Where the original SVG has overlapping labels,
+ // use the largest free rectangle nearest the original location instead of overlapping merges.
+ const free=(l,t,r,b)=>{for(let y=t;y<b;y++)for(let x=l;x<r;x++)if(claimed.has(y*C+x))return false;return true};
+ const place=(q,l,t,r,b)=>{const k=t*C+l,a=get(l,t),lines=String(q.value).split("\n"),longest=Math.max(1,...lines.map(v=>[...v].reduce((n,ch)=>n+(ch.charCodeAt(0)<128?.60:1),0)));q.pt=Math.max(3,Math.min(q.pt,(Math.max(1,(r-l)*5-4)*.75)/longest/.85,Math.max(1,(b-t)*5-2)*.75/(lines.length*1.2)/.85));a.value=q.value;a.pt=q.pt;a.bold=q.bold;a.fg=q.fg;for(let y=t;y<b;y++)for(let x=l;x<r;x++){claimed.set(y*C+x,k);const c=get(x,y);c.pt=q.pt;c.bold=q.bold;c.fg=q.fg;if(x>l)c.bd[0]=0;if(x<r-1)c.bd[1]=0;if(y>t)c.bd[2]=0;if(y<b-1)c.bd[3]=0}if(r-l>1||b-t>1)merges.push([l,t,r,b]);};
+ // Small stamp boxes first; large labels subsequently adapt to avoid obscuring stamp characters.
+ labels.sort((a,b)=>(!a.value.trim())-(!b.value.trim())||(a.e[2]-a.e[0])*(a.e[3]-a.e[1])-(b.e[2]-b.e[0])*(b.e[3]-b.e[1]));
+ for(const q of labels){let [l,t,r,b]=q.e;if(!q.value.trim()&&id!=='sheetShift')continue;if(free(l,t,r,b)){place(q,l,t,r,b);continue}
+  let best=null,score=0;
+  // Find a maximal free rectangle inside the intended bounds.
+  for(let y=t;y<b;y++){let hist=Array(r-l).fill(0);for(let yy=y;yy<b;yy++){for(let x=l;x<r;x++)hist[x-l]=claimed.has(yy*C+x)?-1:hist[x-l]===-1?-1:hist[x-l]+1;let x=l;while(x<r){while(x<r&&hist[x-l]<0)x++;let a=x;while(x<r&&hist[x-l]>=0)x++;let val=(x-a)*(yy-y+1);if(val>score){score=val;best=[a,y,x,yy+1]}}}}
+  if(best){place(q,...best);continue}
+  // Preserve every label even if the source positions are inseparable at the Excel grid resolution.
+  if(!q.value.trim())continue;let key=claimed.get(t*C+l);if(key!==undefined){const c=grid.get(key);c.value+=(c.value?'\n':'')+q.value;c.pt=Math.min(c.pt,q.pt);overflow.push(q.value)}else{place(q,l,t,r,b)}
+ }
+ const rows=Array.from({length:R},()=>[]);
+ for(const [k,c] of grid){let x=k%C,y=Math.floor(k/C);if(c.value===undefined&&!c.bg&&!c.bd.some(Boolean))continue;if(c.bg==='white'||c.bg==='#fff'||c.bg==='#ffffff')c.bg=null;if(c.value===undefined&&!c.bg&&!c.bd.some(Boolean))continue;
+  let v=c.value;if(v!==undefined&&/^-?(?:0|[1-9]\d*)(?:\.\d+)?$/.test(v)&&Number.isFinite(Number(v))){c.decimals=(v.split('.')[1]||'').length;v=Number(v);}
+  rows[y].push({x,v,s:styles.style(c)});
+ }
+ for(const a of rows)a.sort((a,b)=>a.x-b.x);
+ return {C,R,rows,merges,overflow};
+}
+function worksheet612(pages,geom,drawing=false){
+ const C=pages[0].C,R=pages[0].R,last=R*pages.length;let body='',merges=[];
+ for(const [i,p] of pages.entries()){
+  for(let y=0;y<R;y++){let row=i*R+y+1,cs=(p.rows[y]||[]).map(({x,v,s})=>{const ref=colName(x+1)+row;return v===undefined?`<c r="${ref}" s="${s}"/>`:typeof v==='number'?`<c r="${ref}" s="${s}"><v>${v}</v></c>`:`<c r="${ref}" s="${s}" t="inlineStr"><is><t xml:space="preserve">${xe(v)}</t></is></c>`}).join('');body+=`<row r="${row}" ht="3.75" customHeight="1">${cs}</row>`}
+  merges.push(...p.merges.map(([l,t,r,b])=>`${colName(l+1)}${i*R+t+1}:${colName(r)}${i*R+b}`));
+ }
+ const print=`<printOptions horizontalCentered="1" verticalCentered="1"/><pageMargins left="${geom.m}" right="${geom.m}" top="${geom.m}" bottom="${geom.m}" header="0" footer="0"/><pageSetup paperSize="${geom.a3?8:9}" orientation="${geom.land?'landscape':'portrait'}" fitToWidth="1" fitToHeight="1"/>`;
+ return xmlHead+`<worksheet xmlns="${NS}" xmlns:r="${REL}"><sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><dimension ref="A1:${colName(C)}${last}"/><sheetViews><sheetView workbookViewId="0" showGridLines="0" zoomScale="85"/></sheetViews><sheetFormatPr defaultRowHeight="3.75"/><cols><col min="1" max="${C}" width="0.71484375" customWidth="1"/></cols><sheetData>${body}</sheetData>${merges.length?`<mergeCells count="${merges.length}">${merges.map(r=>`<mergeCell ref="${r}"/>`).join('')}</mergeCells>`:''}${print}${pages.length>1?`<rowBreaks count="${pages.length-1}" manualBreakCount="${pages.length-1}">${pages.slice(1).map((_,i)=>`<brk id="${(i+1)*R}" min="0" max="16383" man="1"/>`).join('')}</rowBreaks>`:''}${drawing?'<drawing r:id="rId1"/>':''}</worksheet>`;
+}
+async function makeXlsx612(ids=Object.keys(names69),range=null){
+ if(ids.includes('sheetRoute')&&mapKind610()==='missing')throw Error('作業動線図の厨房図面を基本登録に追加してください。');
+ const dates=range||rdates(...rperiod(rclosing(rparse(data.daily.date),rclose()),rclose())),styles=excelStyles612();
+ const files={},ranges=[],names=[],links=[],ct=[];
+ const jobs=ids.map(id=>{excelCapture612=id!=='sheetRoute';try{return {id,geom:excelGeometry612(excelPaper612(id)),imgs:sheets69(id,false,$('#large59').checked?1.13:1,dates)}}finally{excelCapture612=false}});
+ const aNS='http://schemas.openxmlformats.org/drawingml/2006/main',xNS='http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing';
+ for(const [j,{id,geom,imgs}] of jobs.entries()){
+  const title=names69[id],i=j+1;
+  let pages,pics=[],rs=[];
+  if(id==='sheetRoute'){
+   const C=Math.floor(geom.w/5),R=Math.floor(geom.h/5);pages=imgs.map(()=>({C,R,rows:[],merges:[]}));
+   for(const [k,svg] of imgs.entries()){
+    const el=new DOMParser().parseFromString(svg,'image/svg+xml').documentElement,[,,w,h]=el.getAttribute('viewBox').trim().split(/\s+/).map(Number),sc=Math.min(C*5/w,R*5/h),px=w*sc,py=h*sc;
+    const fn=`form${i}_${k+1}.png`,rid=`rId${k+1}`;files['xl/media/'+fn]=await png610(svg,3000);rs.push([rid,'image','../media/'+fn]);
+    const pos=(tag,x,y)=>{const c=Math.floor(x/5),r=Math.floor(y/5);return `<xdr:${tag}><xdr:col>${c}</xdr:col><xdr:colOff>${Math.round((x-c*5)*9525)}</xdr:colOff><xdr:row>${r}</xdr:row><xdr:rowOff>${Math.round((y-r*5)*9525)}</xdr:rowOff></xdr:${tag}>`};
+    const x=(C*5-px)/2,y=k*R*5+(R*5-py)/2;
+    pics.push(`<xdr:twoCellAnchor editAs="oneCell">${pos('from',x,y)}${pos('to',x+px,y+py)}<xdr:pic><xdr:nvPicPr><xdr:cNvPr id="${k+1}" name="${title}"/><xdr:cNvPicPr><a:picLocks noChangeAspect="1"/></xdr:cNvPicPr></xdr:nvPicPr><xdr:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></xdr:blipFill><xdr:spPr><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></xdr:spPr></xdr:pic><xdr:clientData fPrintsWithSheet="1"/></xdr:twoCellAnchor>`)
+   }
+   files['xl/worksheets/_rels/sheet'+i+'.xml.rels']=rels([['rId1','drawing','../drawings/drawing'+i+'.xml']]);files['xl/drawings/_rels/drawing'+i+'.xml.rels']=rels(rs);files['xl/drawings/drawing'+i+'.xml']=xmlHead+`<xdr:wsDr xmlns:xdr="${xNS}" xmlns:a="${aNS}" xmlns:r="${REL}">${pics.join('')}</xdr:wsDr>`;
+   ct.push(`<Override PartName="/xl/drawings/drawing${i}.xml" ContentType="application/vnd.openxmlformats-officedocument.drawing+xml"/>`)
+  }else pages=imgs.map(s=>nativeForm612(s,geom,styles,id));
+  const {C,R}=pages[0];names.push(`<sheet name="${title}" sheetId="${i}" r:id="rId${i}"/>`);links.push(['rId'+i,'worksheet','worksheets/sheet'+i+'.xml']);ct.push(`<Override PartName="/xl/worksheets/sheet${i}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`);
+  ranges.push(`<definedName name="_xlnm.Print_Area" localSheetId="${j}">${pages.map((_,k)=>`'${title}'!$A$${k*R+1}:$${colName(C)}$${(k+1)*R}`).join(',')}</definedName>`);
+  files['xl/worksheets/sheet'+i+'.xml']=worksheet612(pages,geom,id==='sheetRoute');
+ }
+ files['[Content_Types].xml']=xmlHead+`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${ct.join('')}</Types>`;
+ files['_rels/.rels']=rels([['rId1','officeDocument','xl/workbook.xml']]);files['xl/workbook.xml']=xmlHead+`<workbook xmlns="${NS}" xmlns:r="${REL}"><bookViews><workbookView/></bookViews><sheets>${names.join('')}</sheets><definedNames>${ranges.join('')}</definedNames></workbook>`;files['xl/_rels/workbook.xml.rels']=rels([...links,['rId'+(ids.length+1),'styles','styles.xml']]);files['xl/styles.xml']=styles.xml();
  return zipStore(files)
 }
 
-const excelBtn=document.createElement('button');excelBtn.id='downloadExcel';excelBtn.textContent='4帳票をExcel保存（.xlsx）';$('#downloadJson').before(excelBtn);excelBtn.onclick=async()=>{excelBtn.disabled=true;try{let blob=await makeXlsx(),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`給食FLOW_${demo?'体験_':''}${fileDate()}.xlsx`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);exportStatus('Excelの印刷範囲は保存時の帳票画像です。編集用データは各シートの下にあります。')}catch(e){exportStatus('Excel出力失敗：'+e.message)}finally{excelBtn.disabled=false}};
+async function makeXlsx(ids=Object.keys(names69),range=null){return makeXlsx612(ids,range)}
+
+const excelBtn=document.createElement('button');excelBtn.id='downloadExcel';excelBtn.textContent='選択した帳票をExcel保存（.xlsx）';$('#downloadJson').before(excelBtn);excelBtn.onclick=async()=>{excelBtn.disabled=true;const preview=$('#excelPreview612');if(preview)preview.disabled=true;try{let choice=$('#printChoice').value,ids=choice==='all'?Object.keys(names69):[choice],blob=await makeXlsx(ids),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`給食FLOW_${demo?'体験_':''}${fileDate()}.xlsx`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);exportStatus('Excel保存を開始しました。シフト・工程・配缶はセル編集可能、動線図は図面画像です。');toast('Excel保存を開始しました')}catch(e){exportStatus('Excel出力失敗：'+e.message);alert('Excel出力失敗：'+e.message)}finally{excelBtn.disabled=false;if(preview)preview.disabled=false}};
 
 
 // External AI scanning: no API key, no automatic upload. Only reviewed structured text is applied.
@@ -2039,7 +2140,7 @@ const desk=el('section','desk68','desk68',`
  <div id="cards68"></div>
  <div id="coach68" class="coach68"><img alt="" src="${ART.shiro}" width="62" height="62"><div><b>はじめての方へ</b><p>見本を使って、4つの帳票の作り方を順番に体験できます。</p></div><button id="learn68">${ic('play')}チュートリアルを始める</button><button id="dismiss68" aria-label="初回案内を閉じる">${ic('x')}</button></div>
  <div class="links68"><button id="settings68">${ic('gear')}基本登録</button><button id="backup68">${ic('save')}CSV・バックアップ</button><button id="manual68">${ic('book')}操作ガイド</button></div>
- <div id="recents68"></div><div class="foot68">STUDIOTOMO　／　Ver.6.10</div>`);
+ <div id="recents68"></div><div class="foot68">STUDIOTOMO　／　Ver.6.12</div>`);
 home.prepend(desk);
 $('#cards68').append(tiles);
 const ordered=[1,4,3,5].map(n=>tiles.querySelector('[data-jump="'+n+'"]'));
@@ -2228,6 +2329,7 @@ const paper69=$('#paperChoice');
 paper69.prepend(new Option('原本どおり','forms'));paper69.value='forms';
 const formSelect610=$('#formatOut67'), bar610=$('#printChoice').closest('.actionRow');
 bar610.classList.add('printBar610');exportBtn56.textContent='JPEGを保存';
+ const excelPreview612=document.createElement('button');excelPreview612.type='button';excelPreview612.id='excelPreview612';excelPreview612.className='ghost';excelPreview612.textContent='Excel保存（.xlsx）';bar610.append(excelPreview612);excelPreview612.onclick=()=>$('#downloadExcel').click();
 const use610=formSelect610.closest('label');
 use610.firstChild.nodeValue='作業工程表の様式';
 bar610.insertBefore(use610,paper69.closest('label'));
@@ -2242,7 +2344,7 @@ details69.closest('label').lastChild.nodeValue=' 明細を表示（印刷対象�
 const planNote=el('p','muted no-print','planMsg610','施設の平面図をPNG・JPEG・WebPで登録できます。図面を変更した場合は設備と経路の位置もご確認ください。');
 $('#kitchenImageInput').closest('.forms').before(planNote);
 $('#kitchenPreview').addEventListener('error',()=>{const src=$('#kitchenPreview').getAttribute('src');if(src&&data.basic.kitchenImage===src){badImage610=src;planNote.textContent='登録済みの図面を表示できません。画像を再登録してください。';if(output.classList.contains('active'))renderPreview69()}});
-const excelNote=el('p','muted no-print','excelNote610','Excelの各シートには、保存時の帳票画像と印刷範囲外の編集用データが入ります。画像の更新はアプリで編集後、再出力してください。');
+const excelNote=el('p','muted no-print','excelNote610','Excelは帳票のみ出力します。シフト・工程・配缶はセル編集可能です。動線図は施設図面を含む画像です。Excelで変更した内容はアプリには反映されません。');
 $('#downloadExcel').closest('.actionRow')?.after(excelNote);if(!excelNote.isConnected)$('#downloadExcel').after(excelNote);
 const rostPaper69=$('#rosterPaper');
 rostPaper69.replaceChildren(new Option('A4 縦（前半・後半）','A4 portrait'));
