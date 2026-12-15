@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>みんなで作ろう学校給食フロー Ver.6.14</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>みんなで作ろう給食フロー Ver.6.14</title><meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
 <style>
 :root{--bg:#f3f7fa;--card:#ffffff;--line:#d7e2ea;--ink:#234155;--sub:#5d7283;--blue:#2a6b95;--green:#4a8f73;--yellow:#e9b84c;--pink:#ec96b5;--orange:#e48c41;--soft:#e9f3fa;--shadow:0 10px 24px rgba(35,65,85,.08)}
 *{box-sizing:border-box}
@@ -378,13 +378,36 @@ body #rosterTable th .rosterDate small{font-size:12px;white-space:nowrap}
 @media(max-width:1090px){#outputScreen .printBar610{grid-template-columns:1fr 1fr 1fr}#outputScreen .printBar610>label:has(#printDetails){grid-column:auto}}
 @media(max-width:700px){#outputScreen .printBar610{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px;gap:10px}#outputScreen .printBar610>label:has(#formatOut67){grid-column:1/-1;order:-1!important}#outputScreen .printBar610>label:has(#printDetails){grid-column:1/-1}#outputScreen .printBar610 button{font-size:14px}#pages69 .tools69 h3{font-size:16px}#pages69 .tools69 small{display:block;font-size:13px}}
 @media print{body #print69 svg{border:0!important;box-shadow:none!important;border-radius:0!important}#print69 svg text{letter-spacing:normal!important;line-height:1}}
-</style></head>
+</style><style id="st-board-ui">
+/* st-board-ui-2026-12-15: RUNRUN-board style unification + readability fixes (Muse patch layer) */
+:root{--bg:#eef7ff;--sub:#476578;--line:#cfe9fb;--blue:#1f8fe0;--shadow:0 10px 26px rgba(64,150,210,.14)}
+body{background:linear-gradient(180deg,#e9f6ff,#f4fbff 55%,#ffffff)!important}
+.header{background:#ffffff!important;border-bottom:2px solid #d8effc!important;color:#203952!important;box-shadow:0 4px 18px rgba(64,150,210,.10)}
+.header .brand{color:#7d97a8!important}
+#saveState{color:#476578!important;font-weight:700!important}
+.headerTools68 button,.header button.ghost{background:#eaf6ff!important;color:#125f96!important;border:2px solid #bfe2f7!important;border-radius:999px!important;font-weight:800!important}
+.card{background:#ffffff!important;border:2px solid #cfe9fb!important;border-radius:24px!important;box-shadow:0 10px 26px rgba(64,150,210,.13)!important}
+.subcard{background:#f4fbff!important;border:1.5px solid #d8effc!important;border-radius:18px!important}
+.sectionTitle{color:#125f96!important}
+button{border-radius:999px!important;min-height:50px}
+button.alt{background:#eaf6ff!important;color:#125f96!important;border:2px solid #bfe2f7!important;box-shadow:0 4px 0 #cfe9fb!important}
+button.ghost{background:#ffffff!important;color:#125f96!important;border:2px solid #d8effc!important}
+.bigBtn{border-radius:999px!important;min-height:60px!important;font-size:18px!important}
+input,select,textarea{border-radius:14px!important;border:2px solid #cfe9fb!important;background:#fbfdff!important}
+.nav{background:rgba(255,255,255,.96)!important;border-top:2px solid #d8effc!important;box-shadow:0 -6px 20px rgba(64,150,210,.12)!important}
+.nav button{border-radius:18px!important;min-height:56px;color:#476578!important}
+.nav button.active{background:#38a8e8!important;color:#ffffff!important;box-shadow:0 6px 16px rgba(56,168,232,.35)!important}
+.muted{color:#476578!important}
+.chip614,.steps614 button,.steps614 .step{border-radius:999px!important}
+table th{background:#eaf6ff!important;color:#125f96!important}
+</style>
+</head>
 <body>
-<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>学校給食フロー</b><small>Ver.6.14 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
+<header class="header"><div class="headerInner"><div class="brand">STUDIOTOMO / KYUSHOKU FLOW</div><div class="headrow"><b>給食フロー</b><small>Ver.6.14 学校・保育所対応</small></div><div id="modeBar" hidden><strong>体験モード・実務使用不可</strong> <button id="demoReset" class="alt">見本に戻す</button> <button id="demoExit" class="alt">体験を終了</button></div><div id="saveState" role="status"></div><button id="guideHeader" class="ghost no-print" style="margin-top:6px;padding:7px 12px;font-size:13px">使い方・注意事項</button></div></header>
 <div class="wrap">
 <nav class="nav no-print" aria-label="メニュー"><button class="active" data-screen="homeScreen">ホーム</button><button data-screen="basicScreen">基本登録</button><button data-screen="dailyScreen">毎日登録</button><button data-screen="outputScreen">PDF印刷</button></nav>
 <section id="homeScreen" class="screen active">
-<div class="homehero"><img id="titleArt" data-art="title" alt="みんなで作ろう 学校給食フロー" width="1536" height="864"><p>毎日の給食に必要な４つの帳票を、ひとつのアプリで。</p></div>
+<div class="homehero"><img id="titleArt" data-art="title" alt="みんなで作ろう 給食フロー" width="1536" height="864"><p>毎日の給食に必要な４つの帳票を、ひとつのアプリで。</p></div>
 <section class="card tutorial no-print" aria-labelledby="tutorialHeading"><div class="tutorialHead"><div><div class="tutorialKicker">はじめての方へ</div><h2 id="tutorialHeading">4つの帳票を順番に作ろう！</h2><p>まず基本登録を1回。毎日は、日付と献立を入力してから、下の順番で帳票を作成します。</p></div><img data-art="fu" alt="ふーぴょん" width="84" height="84"></div><div class="tilegrid" id="tiles"></div><p class="tutorialFinish">最後に確認 → PDF印刷・Excel出力・CSV出力 → バックアップ</p><button id="guidedStart" class="mainstart">チュートリアルを始める <small>見本を使って4つの操作を順番に体験</small></button><p class="muted tutorialFoot">各アイコンから直接、実際の帳票編集にも進めます。</p></section>
 <div class="card startcard"><h2>どこから始めますか？</h2><button id="demoStart" class="mainstart">サンプルで体験する <small>単独調理場・親子給食の見本</small></button><button id="goBasicTop" class="alt mainstart">基本登録 <small>施設・担当者・厨房・クラスを最初に登録</small></button><button id="goDailyTop" class="mainstart">毎日登録 <small>日付を選び、帳票を作成</small></button><button id="goPrintHome" class="ghost mainstart">確認・PDF印刷</button><button id="goDataHome" class="ghost mainstart" style="grid-column:1/-1">データ保存・CSV出力 <small>バックアップ・復元・Excelで確認</small></button></div>
 <div class="card guideHome"><h2>はじめて帳票を作る方へ</h2><p>見本を見ながら入力・修正し、施設指定の紙の帳票に書き写せます。手順と注意事項を確認してから使用してください。</p><button id="guideHome" class="ghost" style="width:100%">紙への書き写し方・マニュアル</button></div><p class="muted">試作版・最終確認は現場責任者が行います。データはこのブラウザ内に保存されます。</p></section>
@@ -2097,8 +2120,8 @@ help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.2q-2 1-2 2.5M12
 const ic=k=>'<svg class="ic68" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[k]+'</svg>';
 document.head.append($('#theme68'));
 const header=$('.headerInner'),home=$('#homeScreen'),tiles=$('#tiles'),first=read68(intro68)!=='1';
-const brand=el('button','brand68','brand68','<img width="49" height="49" alt="" src="'+ART.fu+'"><span><small>みんなで作ろう</small>学校給食フロー</span>');
-brand.setAttribute('aria-label','みんなで作ろう学校給食フロー　ホーム');brand.onclick=()=>{stopTour();showScreen('homeScreen')};
+const brand=el('button','brand68','brand68','<img width="49" height="49" alt="" src="'+ART.fu+'"><span><small>みんなで作ろう</small>給食フロー</span>');
+brand.setAttribute('aria-label','みんなで作ろう給食フロー　ホーム');brand.onclick=()=>{stopTour();showScreen('homeScreen')};
 const mode=el('button','mode68','mode68'),tools=el('div','headerTools68'),store=el('div','store68','',ic('check'));
 store.append($('#saveState'));tools.append(store,mode,fullBtn);header.prepend(brand,tools);
 function fullLabel(){const yes=fullBtn.getAttribute('aria-pressed')==='true';fullBtn.innerHTML=ic(yes?'mini':'full')+'<span>'+(yes?'全画面を解除':'全画面')+'</span>';fullBtn.setAttribute('aria-label',yes?'全画面表示を解除':'全画面表示')}
